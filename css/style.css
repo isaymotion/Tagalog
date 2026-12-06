@@ -160,7 +160,7 @@ main {
 .page { max-width: 880px; margin: 0 auto; }
 .tabbar { display: none; }
 
-@media (max-width: 1099px) {
+@media (max-width: 999px) {
   .shell { grid-template-columns: minmax(0, 1fr); }
   .rail {
     /* align-self: the rail is a child of the .shell grid, where "start" would make this fixed box as tall as its content (so it could not scroll) */
@@ -203,7 +203,7 @@ main {
 .attribution { margin: 0 0 6px; color: var(--night-ink); font-weight: 600; }
 .attribution a { color: var(--night-ink); text-underline-offset: 3px; }
 .disclaimer { margin: 0; font-size: .84rem; max-width: 90ch; }
-@media (max-width: 1099px) { .site-foot { padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px)); } }   /* clear the tab bar */
+@media (max-width: 999px) { .site-foot { padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px)); } }   /* clear the tab bar */
 .backup { margin: 4px 0 22px; padding: 18px 20px; border: 1px solid color-mix(in srgb, var(--night-ink-2) 30%, transparent); border-radius: 14px; background: color-mix(in srgb, var(--night-ink) 5%, transparent); max-width: 760px; }
 .backup__head { display: flex; gap: 14px; align-items: flex-start; }
 .backup__icon { flex: none; width: 26px; height: 26px; color: var(--night-ink); margin-top: 2px; }
@@ -1122,3 +1122,31 @@ mark.exw { background: var(--mark); color: inherit; font-weight: 700; border-rad
 .support-card h2{margin:0 0 6px;font-size:1.1rem}
 .support-card p{margin:0 0 12px}
 .support-card p:last-child{margin-bottom:0}
+
+/* ---------- Sidebar button: sidebar shown -> hidden -> full screen (iPad and desktop) ---------- */
+@media (max-width: 720px) { .collapse-btn { display: none; } }
+@media (min-width: 1000px) {
+  .nav-collapsed .rail { display: none; }
+  .nav-collapsed .shell { grid-template-columns: minmax(0, 1fr); }
+  .rail__recent { display: block; padding: 10px 12px 0; }   /* Recent is on desktop too, at the top of the rail */
+  .rail__recent:empty { display: none; }
+}
+html.focus-mode .topbar, html.focus-mode .rail, html.focus-mode .nav-backdrop, html.focus-mode .tabbar { display: none !important; }
+html.focus-mode .shell { grid-template-columns: minmax(0, 1fr); }
+html.focus-mode .page { max-width: none; }   /* full screen: the page uses the whole width */
+html.focus-mode .site-foot { padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px)); }
+html.focus-mode body::before { display: none; }
+html.focus-mode main { padding-top: calc(22px + env(safe-area-inset-top, 0px)); }
+.focus-exit {
+  position: fixed; z-index: 200; top: calc(12px + env(safe-area-inset-top, 0px)); right: calc(14px + env(safe-area-inset-right, 0px));
+  width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border-radius: 50%; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.22); background: var(--night); color: var(--night-ink);
+  box-shadow: 0 6px 20px -6px rgba(0,0,0,.45); opacity: .92; transition: opacity .3s;
+}
+.focus-exit[hidden] { display: none; }
+.focus-exit svg { width: 20px; height: 20px; }
+.focus-exit.is-idle { opacity: .28; }
+.focus-exit:hover, .focus-exit:focus-visible { opacity: 1; }
+.focus-exit:focus-visible { outline: 3px solid var(--gold, #8EC2FF); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .focus-exit { transition: none; } }
+@media print { .focus-exit { display: none !important; } }

@@ -4,6 +4,10 @@
    Placeholders like {name} are filled in by the code. */
 window.STRINGS = {
   en: {
+    'sidebar.hide': 'Hide the sidebar',
+    'sidebar.show': 'Show the sidebar',
+    'sidebar.focus': 'Full screen (hide all bars)',
+    'focus.exit': 'Exit full screen',
     'skip': 'Skip to content',
     'menu.title': 'Menu',
     'menu.open': 'Open menu',
@@ -69,6 +73,10 @@ window.STRINGS = {
 
   // Tagalog draft — Dr. Navarro reviews before release
   tl: {
+    'sidebar.hide': 'Itago ang sidebar',
+    'sidebar.show': 'Ipakita ang sidebar',
+    'sidebar.focus': 'Buong screen (itago lahat ng bar)',
+    'focus.exit': 'Lumabas sa buong screen',
     'skip': 'Lumaktaw sa nilalaman',
     'menu.title': 'Menu',
     'menu.open': 'Buksan ang menu',

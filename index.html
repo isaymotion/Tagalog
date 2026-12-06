@@ -26,11 +26,13 @@
   try { var t = JSON.parse(localStorage.getItem('usaptayo.v1') || '{}').settings; if (t && (t.theme === 'light' || t.theme === 'dark')) document.documentElement.setAttribute('data-theme', t.theme); } catch (e) {}
   try { var z = JSON.parse(localStorage.getItem('usaptayo.v1') || '{}').settings.textSize; if (z === '90' || z === '112.5' || z === '125') document.documentElement.style.fontSize = z + '%'; } catch (e) {}
   try { var d = document.documentElement.getAttribute('data-theme'); if (d === 'dark' || (d !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0F1830'); } catch (e) {}
+  try { if (JSON.parse(localStorage.getItem('usaptayo.v1') || '{}').settings.navCollapsed) document.documentElement.classList.add('nav-collapsed'); } catch (e) {}
 </script>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="topbar">
+  <button class="iconbtn collapse-btn" id="collapse-btn" type="button" aria-label="Hide the sidebar" aria-controls="rail"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.5 5v14" stroke="currentColor" stroke-width="2"/></svg></button>
   <a class="brand" href="#/" aria-label="Usap Tayo home"><img src="icons/logo-96.png" alt="" width="34" height="34"><span>Usap Tayo</span></a>
   <div class="navbtns" role="group" aria-label="Page history">
     <button class="iconbtn" id="navBack" type="button" title="Back (Alt+←)" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -48,7 +50,7 @@
 <div class="tspanel" id="textSizePanel" role="dialog" aria-label="Text size" hidden></div>
 
 <div class="shell">
-  <!-- Desktop (1100px and wider): docked rail. Phones and tablets: the same list opens as a drawer from the More tab. -->
+  <!-- Desktop (1000px and wider): docked rail. Phones and tablets: the same list opens as a drawer from the More tab. -->
   <nav class="rail" id="rail" aria-label="Sections" data-i18n-attr="aria-label:menu.main">
     <div class="rail__head">
       <span class="rail__title" data-i18n="menu.title">Menu</span>
@@ -80,7 +82,7 @@
           <p class="backup__meta" id="bk-meta"></p>
           <p class="backup__status" id="bk-status" role="status" aria-live="polite"></p>
         </section>
-        <p class="attribution">App created by Isabella Navarro, MD. Latest version November 2026. <a href="mailto:isaymotion@gmail.com">isaymotion@gmail.com</a></p>
+        <p class="attribution">App created by Isabella Navarro, MD. Latest version December 2026. <a href="mailto:isaymotion@gmail.com">isaymotion@gmail.com</a></p>
         <p class="support-line"><a href="https://ko-fi.com/isaymotion" target="_blank" rel="noopener">♥ Support this app on Ko-fi</a></p>
         <p class="disclaimer" data-i18n="foot.disclaimer">A Tagalog learning and interview aid for the psychiatry service; translations are teaching material, not certified interpretation. Progress stays in this browser unless you export it.</p>
       </div>
