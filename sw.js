@@ -2,12 +2,12 @@
    All isaymotion apps share one origin (isaymotion.github.io), so this worker only ever deletes caches that
    start with its own PREFIX. 'usaptayo-audio' holds the recorded clips and is kept across versions. */
 const PREFIX = 'usaptayo-';
-const VERSION = PREFIX + '3.20.0';
+const VERSION = PREFIX + '3.21.0';
 const KEEP = ['usaptayo-audio'];
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'data/app-meta.js', 'data/changelog.js', 'data/hospital.js', 'data/strings.js',
-  'js/lang.js', 'js/core.js', 'js/views.js', 'js/psych-views.js', 'js/app.js', 'js/conjugate.js',
+  'js/lang.js', 'js/core.js', 'js/views.js', 'js/psych-views.js', 'js/app.js', 'js/skins.js', 'js/conjugate.js',
   'js/data/dict-core.js', 'js/data/dict-everyday.js', 'js/data/dict-clinical.js', 'js/data/dict-more.js', 'js/data/dict-themes.js', 'js/data/examples-1.js', 'js/data/examples-2.js', 'js/data/examples-3.js', 'js/data/examples-4.js', 'js/data/examples-5.js', 'js/data/examples-6.js', 'js/data/examples-7.js', 'js/data/examples-8.js', 'js/data/drills.js', 'js/data/drills-grammar.js', 'js/data/drills-more.js', 'js/drills.js', 'js/data/word-sets.js', 'js/words.js', 'js/data/vocab-sets.js', 'js/vocab.js', 'js/data/verbs.js', 'js/data/verb-sentences.js', 'js/data/affixes.js', 'js/affixes.js', 'js/grammar-handout.js',
   'js/data/lessons.js', 'js/data/lessons-2.js', 'js/data/lessons-3.js', 'js/data/reading.js', 'js/data/reading-2.js', 'js/data/listening.js', 'js/listen.js', 'js/data/listen-reply.js', 'js/reply.js', 'js/data/dialogues.js', 'js/data/dialogues-2.js', 'js/data/psych-phrases.js', 'js/data/psych-shea.js',
   'js/data/psych-cases.js', 'js/data/psych-flow.js', 'js/data/psych-deesc.js', 'js/deesc.js', 'js/data/psych-discharge.js', 'js/data/psych-discharge-cases.js', 'js/discharge.js', 'js/discharge-practice.js', 'js/data/psych-admit-mse.js', 'js/data/psych-mse-cases.js', 'js/mse-practice.js', 'js/data/psych-mse-sheet.js', 'js/mse-sheet.js', 'js/data/psych-sud.js', 'js/sud.js', 'js/data/psych-mood.js', 'js/mood.js', 'js/data/psych-withdrawal.js', 'js/withdrawal.js', 'js/data/psych-phrases-nurse.js', 'js/data/psych-answers.js', 'js/data/psych-answers-nurse.js', 'js/point-listen.js', 'handouts/Tagalog_MSE_Interviewer_Guide.pdf', 'js/data/meta.js', 'js/handout.js', 'js/audio-key.js', 'js/pronounce.js',

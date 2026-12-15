@@ -368,7 +368,7 @@
   App.textSizeSeg = () => '<div class="seg" role="group" aria-label="' + esc(t('textsize.title')) + '">' + TEXT_SIZES.map(([k, l], i) => '<button type="button" data-ts="' + k + '" aria-pressed="' + ((App.state.settings.textSize || '100') === k) + '" class="' + ((App.state.settings.textSize || '100') === k ? 'on' : '') + '" style="font-size:' + (0.82 + i * 0.1).toFixed(2) + 'rem">' + esc(t(l)) + '</button>').join('') + '</div>';
   (() => {
     const btn = $('#textSizeBtn'), panel = $('#textSizePanel');
-    const build = () => { panel.setAttribute('aria-label', t('textsize.title')); panel.innerHTML = '<span class="eyebrow">' + esc(t('textsize.title')) + '</span>' + App.textSizeSeg(); panel.querySelectorAll('[data-ts]').forEach((b) => (b.onclick = () => { App.state.settings.textSize = b.dataset.ts; App.save(); App.applyTextSize(); build(); const on = panel.querySelector('.on'); if (on) on.focus(); })); };
+    const build = () => { panel.setAttribute('aria-label', t('textsize.title')); panel.innerHTML = '<span class="eyebrow">' + esc(t('textsize.title')) + '</span>' + App.textSizeSeg() + Skins.pickerHTML(t('skin.title')); panel.querySelectorAll('[data-ts]').forEach((b) => (b.onclick = () => { App.state.settings.textSize = b.dataset.ts; App.save(); App.applyTextSize(); build(); const on = panel.querySelector('.on'); if (on) on.focus(); })); };
     const open = () => { build(); panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); const on = panel.querySelector('.on'); if (on) on.focus(); };
     const close = () => { if (panel.hidden) return; panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
     btn.onclick = (e) => { e.stopPropagation(); if (panel.hidden) open(); else close(); };
@@ -710,6 +710,8 @@
   applyStatic();
   buildNav();
   App.applyTheme();
+  Skins.init({ get: () => App.state.settings.skin || 'app', set: (v) => { if (v === 'app') delete App.state.settings.skin; else App.state.settings.skin = v; App.save(); } });
+  document.addEventListener('change', (e) => { if (e.target && e.target.name === 'skin') Skins.set(e.target.value); });
   setTopVar();
   bkPaint();
   App.loadAudioPack().then(() => { if (/^#\/(settings|speak)/.test(location.hash)) render(); });
