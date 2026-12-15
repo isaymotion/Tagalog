@@ -32,6 +32,7 @@
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="topbar">
+  <button class="iconbtn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-controls="rail" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   <button class="iconbtn collapse-btn" id="collapse-btn" type="button" aria-label="Hide the sidebar" aria-controls="rail"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.5 5v14" stroke="currentColor" stroke-width="2"/></svg></button>
   <a class="brand" href="#/" aria-label="Usap Tayo home"><img src="icons/logo-96.png" alt="" width="34" height="34"><span>Usap Tayo</span></a>
   <div class="navbtns" role="group" aria-label="Page history">
@@ -42,16 +43,19 @@
     <input id="gsearch" type="search" placeholder="Search words, phrases, lessons…" autocomplete="off" spellcheck="false" aria-label="Search everything" aria-controls="gsuggest">
     <svg class="sicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
     <kbd class="skbd" aria-hidden="true">/</kbd>
+    <button type="button" class="search-cancel" id="search-cancel">Cancel</button>
     <div class="suggest" id="gsuggest" role="listbox" hidden></div>
   </div>
-  <button class="iconbtn" id="textSizeBtn" type="button" title="Text size" aria-label="Text size" aria-expanded="false" aria-controls="textSizePanel"><span class="aa" aria-hidden="true">A<small>A</small></span></button>
+  <button class="iconbtn search-btn" id="search-btn" type="button" title="Search" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+  <button class="iconbtn" id="textSizeBtn" type="button" title="Display" aria-label="Display" aria-expanded="false" aria-controls="textSizePanel"><span class="aa" aria-hidden="true">A<small>A</small></span></button>
   <button class="iconbtn" id="themeBtn" type="button" title="Theme: Match device" aria-label="Theme: Match device"></button>
 </header>
-<div class="tspanel" id="textSizePanel" role="dialog" aria-label="Text size" hidden></div>
+<div class="tspanel" id="textSizePanel" role="dialog" aria-label="Display" hidden></div>
 
 <div class="shell">
   <!-- Desktop (1000px and wider): docked rail. Phones and tablets: the same list opens as a drawer from the More tab. -->
   <nav class="rail" id="rail" aria-label="Sections" data-i18n-attr="aria-label:menu.main">
+    <div class="sheet__grip" aria-hidden="true"></div>
     <div class="rail__head">
       <span class="rail__title" data-i18n="menu.title">Menu</span>
       <button class="iconbtn rail__close" id="navClose" type="button" aria-label="Close menu" data-i18n-attr="aria-label:menu.close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>

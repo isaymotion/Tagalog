@@ -130,11 +130,17 @@
     const list = (window.APP_LINKS || []).filter((a) => a && /^https?:\/\//i.test(a.href || '') && String(a.href).replace(/[?#].*$/, '').replace(/\/+$/, '').split('/').pop().toLowerCase() !== me);
     return list.length ? '<div class="nav-group"><p class="nav-label">' + esc(t('nav.otherApps')) + '</p><ul>' + list.map((a) => '<li><a class="nav-item" href="' + esc(a.href) + '" target="_blank" rel="noopener">' + icons.read + '<span>' + esc(a.name) + '</span><span class="sr-only"> ' + esc(t('nav.newTab')) + '</span></a></li>').join('') + '</ul></div>' : '';
   }
+  // Last group of the menu: Display (opens the Display sheet) and Back up your data (scrolls to the footer panel).
+  function moreGroup() {
+    return '<div class="nav-group nav-group--more"><ul>' +
+      '<li><button type="button" class="nav-item" data-more="display"><span class="nav-item__aa" aria-hidden="true">A<small>A</small></span><span>' + esc(t('menu.display')) + '</span></button></li>' +
+      '<li><button type="button" class="nav-item" data-more="backup">' + icons.check + '<span>' + esc(t('menu.backup')) + '</span></button></li></ul></div>';
+  }
   function buildNav() {
-    $('#railBody').innerHTML = NAV.map(([g, items]) => '<div class="nav-group">' + (g ? '<p class="nav-label">' + esc(t(g)) + '</p>' : '') + '<ul>' + items.map((i) => navItem.apply(null, i)).join('') + '</ul></div>').join('') + otherApps();
+    $('#railBody').innerHTML = NAV.map(([g, items]) => '<div class="nav-group">' + (g ? '<p class="nav-label">' + esc(t(g)) + '</p>' : '') + '<ul>' + items.map((i) => navItem.apply(null, i)).join('') + '</ul></div>').join('') + otherApps() + moreGroup();
     $('#tabbar').innerHTML = [['home', '#/', 'Home', icons.home], ['psych', '#/psych', 'Psychiatry', icons.brain], ['practice', '#/practice', 'Practice', icons.target], ['flash', '#/flash', 'Cards', icons.cards]]
-      .map(([k, h, l, ic]) => '<a href="' + h + '" data-nav="' + k + '">' + ic + '<span>' + l + '</span></a>').join('') +
-      '<button type="button" id="tabMore" data-nav="more" aria-controls="rail" aria-expanded="' + (document.body.classList.contains('drawer-open') ? 'true' : 'false') + '">' + icons.info + '<span>More</span><span class="badge tab-badge" data-badge="news" hidden></span></button>';
+      .map(([k, h, l, ic]) => '<a href="' + h + '" data-nav="' + k + '"><span class="tabbar__ico">' + ic + '</span><span>' + l + '</span></a>').join('') +
+      '<button type="button" id="tabMore" data-nav="more" aria-controls="rail" aria-expanded="' + (document.body.classList.contains('drawer-open') ? 'true' : 'false') + '"><span class="tabbar__ico">' + icons.info + '<span class="badge tab-badge" data-badge="news" hidden></span></span><span>' + 'More</span></button>';
     $('#tabMore').onclick = () => (document.body.classList.contains('drawer-open') ? closeDrawer(true) : openDrawer());
     updateBadges();
   }
@@ -166,18 +172,30 @@
     document.body.classList.add('drawer-open');
     backdrop.hidden = false;
     const b = $('#tabMore'); if (b) b.setAttribute('aria-expanded', 'true');
+    const mb = $('#menu-btn'); if (mb) mb.setAttribute('aria-expanded', 'true');
     setTimeout(() => $('#navClose').focus(), 60);
   }
   function closeDrawer(restoreFocus) {
     if (!document.body.classList.contains('drawer-open')) return;
     document.body.classList.remove('drawer-open');
     backdrop.hidden = true;
-    const b = $('#tabMore'); if (b) { b.setAttribute('aria-expanded', 'false'); if (restoreFocus) b.focus(); }
+    const mb = $('#menu-btn'); if (mb) mb.setAttribute('aria-expanded', 'false');
+    const b = $('#tabMore'); if (b) { b.setAttribute('aria-expanded', 'false'); if (restoreFocus) { const vis = mb && mb.offsetParent !== null ? mb : b; vis.focus(); } }
   }
   App.openDrawer = openDrawer; App.closeDrawer = closeDrawer;
   $('#navClose').onclick = () => closeDrawer(true);
+  $('#menu-btn').onclick = () => (document.body.classList.contains('drawer-open') ? closeDrawer(true) : openDrawer());
   backdrop.onclick = () => closeDrawer(true);
-  rail.addEventListener('click', (e) => { const a = e.target.closest('a'); if (a && a.getAttribute('href') === location.hash) closeDrawer(false); });
+  rail.addEventListener('click', (e) => {
+    const m = e.target.closest('[data-more]');
+    if (m) {
+      const k = m.dataset.more;
+      closeDrawer(false);
+      if (k === 'display') setTimeout(() => window.openDisplayPanel(), 30);
+      else { const b = document.getElementById('backup'); if (b) setTimeout(() => { b.scrollIntoView({ behavior: 'smooth', block: 'start' }); const f = b.querySelector('button, label'); if (f && f.focus) try { f.focus({ preventScroll: true }); } catch (x) {} }, 280); }
+      return;
+    }
+    const a = e.target.closest('a'); if (a && a.getAttribute('href') === location.hash) closeDrawer(false); });
   window.addEventListener('hashchange', () => closeDrawer(false));
   window.addEventListener('resize', () => { if (!drawerMode()) closeDrawer(false); });
   document.addEventListener('keydown', (e) => {
@@ -308,7 +326,7 @@
     try { fn(view, params, q); } catch (e) { console.error(e); view.innerHTML = '<h1>Something went wrong</h1><p class="muted">' + esc(e.message) + '</p><p><a href="#/">Go home</a></p>'; }
     const act = activeHref(path);
     document.querySelectorAll('#railBody .nav-item').forEach((a) => { const on = a.getAttribute('href') === act; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-    document.querySelectorAll('#tabbar [data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === key || (a.dataset.nav === 'more' && MORE_KEYS.includes(key))));
+    document.querySelectorAll('#tabbar [data-nav]').forEach((a) => { const on = a.dataset.nav === key || (a.dataset.nav === 'more' && MORE_KEYS.includes(key)); a.classList.toggle('on', on); if (on && a.tagName === 'A') a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     document.title = (TITLES[key] ? TITLES[key] + ' · ' : '') + 'Usap Tayo';
     App.decorate(view, path, q, key);
     if (key && key !== 'home' && key !== 'more' && key !== '') { // remember the last pages visited for the More screen and drawer
@@ -320,7 +338,7 @@
     else if (!q.p) window.scrollTo(0, 0);
     syncHistory();
     updateBadges();
-    hideSuggest();
+    hideSuggest(); closeSearch();
   }
   App.render = render;
   window.addEventListener('hashchange', render);
@@ -366,13 +384,33 @@
     setTopVar();
   };
   App.textSizeSeg = () => '<div class="seg" role="group" aria-label="' + esc(t('textsize.title')) + '">' + TEXT_SIZES.map(([k, l], i) => '<button type="button" data-ts="' + k + '" aria-pressed="' + ((App.state.settings.textSize || '100') === k) + '" class="' + ((App.state.settings.textSize || '100') === k ? 'on' : '') + '" style="font-size:' + (0.82 + i * 0.1).toFixed(2) + 'rem">' + esc(t(l)) + '</button>').join('') + '</div>';
+  /* ---------- Display sheet (Aa): text size, theme, colour. Bottom sheet on phones, popover beside the bar elsewhere. ---------- */
+  const THEME_MODES = [['system', 'theme.auto'], ['light', 'theme.light'], ['dark', 'theme.dark']];
   (() => {
     const btn = $('#textSizeBtn'), panel = $('#textSizePanel');
-    const build = () => { panel.setAttribute('aria-label', t('textsize.title')); panel.innerHTML = '<span class="eyebrow">' + esc(t('textsize.title')) + '</span>' + App.textSizeSeg() + Skins.pickerHTML(t('skin.title')); panel.querySelectorAll('[data-ts]').forEach((b) => (b.onclick = () => { App.state.settings.textSize = b.dataset.ts; App.save(); App.applyTextSize(); build(); const on = panel.querySelector('.on'); if (on) on.focus(); })); };
-    const open = () => { build(); panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); const on = panel.querySelector('.on'); if (on) on.focus(); };
+    const build = () => {
+      const cur = App.state.settings.textSize || '100', th = themeMode();
+      panel.setAttribute('aria-label', t('display.title'));
+      panel.innerHTML = '<div class="sheet__grip" aria-hidden="true"></div><div class="sheet__head"><h2 class="sheet__title">' + esc(t('display.title')) + '</h2><button type="button" class="btn sheet__done" data-close-panel>' + esc(t('display.done')) + '</button></div>' +
+        '<span class="eyebrow">' + esc(t('textsize.title')) + '</span>' + App.textSizeSeg() +
+        '<span class="eyebrow eyebrow--gap">' + esc(t('theme.title')) + '</span><div class="seg seg--radio" role="radiogroup" aria-label="' + esc(t('theme.title')) + '">' +
+        THEME_MODES.map(([m, k]) => '<label><input type="radio" name="panelTheme" value="' + m + '"' + (th === m ? ' checked' : '') + '><span>' + esc(t(k)) + '</span></label>').join('') + '</div>' +
+        Skins.pickerHTML(t('skin.title'));
+      void cur;
+      panel.querySelectorAll('[data-ts]').forEach((b) => (b.onclick = () => {   // updated in place, so the click still counts as inside the sheet
+        App.state.settings.textSize = b.dataset.ts; App.save(); App.applyTextSize();
+        panel.querySelectorAll('[data-ts]').forEach((x) => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)); });
+      }));
+    };
+    const open = () => { if (!panel.hidden) return; closeSearch(); build(); panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); const on = panel.querySelector('.seg .on'); if (on) on.focus(); };
     const close = () => { if (panel.hidden) return; panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
     btn.onclick = (e) => { e.stopPropagation(); if (panel.hidden) open(); else close(); };
-    document.addEventListener('click', (e) => { if (!panel.hidden && !panel.contains(e.target) && !btn.contains(e.target)) close(); });
+    panel.addEventListener('click', (e) => { if (e.target.closest('[data-close-panel]')) { close(); btn.focus(); } });
+    panel.addEventListener('change', (e) => {
+      if (e.target.name === 'panelTheme') { App.state.settings.theme = e.target.value; App.save(); App.applyTheme(); if (location.hash.startsWith('#/settings')) render(); }
+    });
+    window.openDisplayPanel = () => setTimeout(open, 0);
+    document.addEventListener('click', (e) => { if (!panel.hidden && e.target.isConnected && !panel.contains(e.target) && !btn.contains(e.target)) close(); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) { close(); btn.focus(); } });
     window.addEventListener('hashchange', close);
     App.applyTextSize();
@@ -395,6 +433,7 @@
     if (meta) meta.setAttribute('content', getComputedStyle(root).getPropertyValue('--night').trim() || (dark ? '#0F1830' : '#1C346E'));
     const b = $('#themeBtn'), label = tf('theme.label', { name: App.themeName(m) });
     b.innerHTML = THEME_ICONS[m]; b.title = label; b.setAttribute('aria-label', label);
+    document.querySelectorAll('input[name="panelTheme"]').forEach((r) => { r.checked = r.value === m; });
   };
   $('#themeBtn').onclick = () => {
     App.state.settings.theme = { system: 'light', light: 'dark', dark: 'system' }[themeMode()];
@@ -529,6 +568,19 @@
   const gs = $('#gsearch'), sug = $('#gsuggest');
   let active = -1, results = [];
   function hideSuggest() { sug.hidden = true; active = -1; }
+  /* Phones: the search icon (#search-btn) opens the field full width at the top (body.search-open); Cancel, Escape or any navigation closes it. */
+  const phoneBar = () => matchMedia('(max-width: 720px)').matches;
+  function closeSearch() { document.body.classList.remove('search-open'); }
+  function openSearch() {
+    const pd = $('#textSizePanel'); if (pd && !pd.hidden) { pd.hidden = true; $('#textSizeBtn').setAttribute('aria-expanded', 'false'); }
+    if (document.body.classList.contains('drawer-open')) closeDrawer(false);
+    if (phoneBar()) { document.body.classList.add('search-open'); gs.focus(); if (gs.value.trim()) showSuggest(); }
+    else { gs.focus(); gs.select(); }
+  }
+  window.openSearch = openSearch;
+  $('#search-btn').onclick = openSearch;
+  $('#search-cancel').onclick = () => { closeSearch(); hideSuggest(); gs.blur(); };
+  window.addEventListener('resize', () => { if (!phoneBar()) closeSearch(); });
   function showSuggest() {
     const v = gs.value.trim();
     if (!v) { hideSuggest(); return; }
@@ -548,10 +600,10 @@
       e.preventDefault();
       const a = sug.querySelectorAll('a')[active];
       App.go(a ? a.getAttribute('href') : '#/search?q=' + encodeURIComponent(gs.value.trim()));
-      gs.blur(); hideSuggest();
-    } else if (e.key === 'Escape') { hideSuggest(); gs.blur(); }
+      gs.blur(); hideSuggest(); closeSearch();
+    } else if (e.key === 'Escape') { hideSuggest(); gs.blur(); closeSearch(); }
   });
-  document.addEventListener('click', (e) => { if (!e.target.closest('.searchwrap')) hideSuggest(); else if (e.target.closest('.suggest a')) { hideSuggest(); gs.blur(); } });
+  document.addEventListener('click', (e) => { if (!e.target.closest('.searchwrap')) hideSuggest(); else if (e.target.closest('.suggest a')) { hideSuggest(); gs.blur(); closeSearch(); } });
 
   /* ---------- Global events ---------- */
   document.addEventListener('click', (e) => {
@@ -569,7 +621,7 @@
     if (e.altKey && (e.key === 'ArrowLeft' || e.key === 'ArrowRight') && !e.target.matches('input,textarea,select,[contenteditable]')) {
       e.preventDefault(); if (e.key === 'ArrowLeft') history.back(); else history.forward(); return;
     }
-    if (e.key === '/' && !e.target.matches('input,textarea,select')) { e.preventDefault(); gs.focus(); return; }
+    if (e.key === '/' && !e.target.matches('input,textarea,select')) { e.preventDefault(); openSearch(); return; }
     App.keyHandler && App.keyHandler(e);
   });
 
@@ -698,7 +750,7 @@
     e.preventDefault();
     if (inFocus()) exitFocus();
     if (document.body.classList.contains('drawer-open') && typeof closeDrawer === 'function') closeDrawer();
-    q.focus(); if (q.select) q.select();
+    window.openSearch();
   }, true);   // capture: runs before the app's own "/" handler, so full screen closes first
 
   /* ---------- Install + offline ---------- */

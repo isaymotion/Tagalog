@@ -4,6 +4,16 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '3.22.0', date: '2026-12-15', title: 'Easier navigation',
+    items: [
+      { type: 'feature', text: 'A calmer top bar on phones: the menu button (☰) is back at the left, then Back and Forward, the Usap Tayo name, Search and Aa. The sidebar button and the theme button no longer crowd the bar.' },
+      { type: 'feature', text: 'Aa now opens a Display sheet with Text size, Theme (Match device, Light or Dark) and the colour themes together, with a Done button.' },
+      { type: 'feature', text: 'Tap the search icon to search in full screen on your phone; Cancel or Escape closes it, and the / key still opens it.' },
+      { type: 'feature', text: 'The More tab opens the whole menu as a sheet from the bottom, ending with Display and Back up your data. The tab you are on is shown with a soft pill.' },
+      { type: 'update', text: 'A new Home: your next lesson with a Start lesson button, today’s review and the daily mix side by side, psychiatry Tagalog shortcuts, and a row to swipe through Lessons, Dictionary, Verb trainer and Listen and reply. Streak and XP are on the Progress page.' }
+    ]
+  },
+  {
     version: '3.21.0', date: '2026-12-15', title: 'Colour themes',
     items: [
       { type: 'feature', text: 'Colour themes: tap Aa to pick one of 12 colours for the app — App colour, Pocket LCD, 8-bit Red, Indigo, Pastel, Sepia, High contrast, OLED black, Ube, Mango, Jeepney and Manila Bay sunset. Each works in light and dark mode (Pocket LCD is light only, OLED black is dark only). Your choice is saved on this device and in backups.' }

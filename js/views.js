@@ -53,38 +53,48 @@
     const decks = App.decks();
     const due = decks.find((d) => d.id === 'due').ids.length;
     const lessonsDone = Object.keys(s.done.lessons).length;
+    const nLessons = (window.LESSONS || []).length;
     const nextLesson = (window.LESSONS || []).find((l) => !(l.id in s.done.lessons));
     const isNew = s.seenVersion !== APP_META.version;
+    const streak = App.streakNow();
+    const nVerbs = (window.VERBS || []).length;
+    const nReply = App.replyItems ? App.replyItems().length : (window.LISTEN_REPLY || []).length;
+    const nCases = (window.PSYCH_CASES || []).length, nSecs = (window.PSYCH_SECTIONS || []).length;
     const tile = (h, eyebrow, title, p) => '<a class="tile" href="' + h + '"><span class="eyebrow">' + eyebrow + '</span><h3>' + title + '</h3>' + (p ? '<p>' + p + '</p>' : '') + '</a>';
     const pins = (s.pins || []).slice().reverse();
     const recent = (s.recent || []).filter((r) => !/^#\/(more|settings|progress|new|about|search)/.test(r.hash) && !App.isPinned(r.hash)).slice(0, 4);
-    // One quick drill a day, rotating so the Home screen nudges different skills.
-    const quick = [['#/verbs', 'Verb trainer', '10 aspect questions'], ['#/affixes', 'Panlapi', 'Take 10 words apart'], ['#/drills/build', 'Build the sentence', 'Put 10 sentences in order'], ['#/drills/markers', 'Choose the marker', 'Ang, ng or sa: 10 gaps'], ['#/drills/dictation', 'Numbers, times and doses', 'Hear 10 lines and type them'], ['#/drills/families', 'Word families', 'One root, many words'], ['#/drills/translate', 'Say it in Tagalog', 'Type 10 sentences'], ['#/drills/focus', 'Switch the focus', '10 sentences, the other topic'], ['#/drills/errors', 'Find the mistake', 'Tap the wrong word in 10 sentences'], ['#/drills/stress', 'Same spelling, different stress', 'Bukas: tomorrow or open?'], ['#/drills/aspect', 'Choose the aspect', 'Kumain, kumakain or kakain: 10 sentences'], ['#/drills/particle', 'Choose the small word', 'Na, pa, lang, muna: 10 gaps'], ['#/drills/change', 'Change the sentence', 'Question, negative, respectful, another time'], ['#/drills/lessongaps', 'Practise a lesson', '10 gap sentences on one lesson'], ['#/reply', 'Listen and reply', 'Hear 10 lines, choose the reply'], ['#/psych/interp', 'What is the patient saying?', 'Interpret 10 lines'], ['#/psych/listen', 'Listening drill', 'Hear 10 replies, pick the meaning'], ['#/listen', 'Listening exercise', 'One recording, questions and dictation'], ['#/flash/psych', 'Psychiatry flashcards', 'A quick review'], ['#/psych/cases', 'Case simulation', 'One interview, with feedback'], ['#/vocab/match', 'Match the pairs', 'Tap 15 words to their meanings'], ['#/vocab/opp', 'Opposites', 'Find the opposite of 10 words'], ['#/vocab/hear', 'Hear the word', 'Hear 10 words, pick the meaning'], ['#/vocab/context', 'In context', 'Fill the gap in 10 sentences']];
-    const qd = quick[Math.floor(Date.now() / 864e5) % quick.length];
-    el.innerHTML =
-      '<section class="hero"><svg class="rays" viewBox="0 0 100 100" aria-hidden="true">' + Array.from({ length: 8 }, (_, k) => '<rect x="47" y="2" width="6" height="30" fill="#e3b53f" transform="rotate(' + k * 45 + ' 50 50)"/>').join('') + '<circle cx="50" cy="50" r="16" fill="#e3b53f"/></svg>' +
-      '<img src="icons/logo-96.png" alt=""><div><h1>Usap Tayo</h1><p>Tagalog for everyday life and for the psychiatric interview.</p></div></section>' +
-      (isNew ? '<a class="tile" href="#/new" style="margin-top:12px;border-color:var(--gold)"><span class="eyebrow">What\'s New · v' + esc(APP_META.version) + '</span><h3 style="margin-top:4px">' + esc(APP_CHANGELOG[0].title) + '</h3><p>See what\'s in this version.</p></a>' : '') +
-      '<div class="stats" style="margin-top:14px">' +
-      '<div class="stat"><b>' + App.streakNow() + '</b><span>day streak</span></div>' +
-      '<div class="stat"><b>' + due + '</b><span>cards due</span></div>' +
-      '<div class="stat"><b>' + lessonsDone + '/' + LESSONS.length + '</b><span>lessons done</span></div>' +
-      '<div class="stat"><b>' + s.xp + '</b><span>XP · level ' + esc(s.level || '—') + '</span></div></div>' +
-      '<h2 style="margin-top:22px">Today</h2><div class="grid">' +
-      (due ? tile('#/flash/due', 'Review', due + ' cards due', 'Spaced repetition keeps words fresh.') : tile('#/flash', 'Flashcards', 'Start a deck', 'Vocabulary, verbs, and psychiatry phrases.')) +
-      tile('#/daily', 'Daily mix · 5 minutes', App.dailyToday() != null ? 'Done today: ' + App.dailyToday() + '%' : 'Ten mixed questions', App.dailyToday() != null ? 'Go again for a new set.' : 'Two words, then one question from each of eight drills.') +
-      tile(qd[0], 'Quick practice', qd[1], qd[2]) +
-      (nextLesson ? tile('#/lessons/' + nextLesson.id, 'Next lesson · ' + esc(nextLesson.level), esc(nextLesson.title), esc(nextLesson.summary)) : '') +
-      (!s.level ? tile('#/placement', 'New here?', 'Take the placement test', '25 questions to find your level.') : '') +
-      '</div>' +
-      (pins.length ? '<h2 style="margin-top:22px">Pinned</h2><div class="grid">' + pins.map((p) => tile(esc(p.hash), esc(p.sec || 'Pinned'), esc(p.title))).join('') + '</div>' : '') +
-      (recent.length ? '<h2 style="margin-top:22px">Continue</h2><div class="grid">' + recent.map((r) => tile(esc(r.hash), esc(r.sec || 'Recent'), esc(r.title))).join('') + '</div>' : '') +
-      '<h2 style="margin-top:22px">Psychiatry Tagalog</h2><div class="grid">' +
-      tile('#/psych/s/hallucinations', 'Interview', 'Hallucinations', '"May bumubulong ba sa iyo?" and more.') +
-      tile('#/psych/s/suicide', 'Risk', 'Suicide risk assessment', 'Direct, respectful questions from ideation to plan.') +
-      tile('#/psych/mcases', 'Ward', 'Admission MSE practice', 'Interview, document, compare with a model answer.') +
-      tile('#/psych', 'All sections', 'Open the psychiatry track', PSYCH_SECTIONS.length + ' sections, ' + PSYCH_CASES.length + ' cases, and the ward tools.') + '</div>' +
-      '<p class="muted small" style="margin-top:18px">The <a href="#/dict">Dictionary</a> and every other page are listed under <a href="#/more">More</a>, and the search box at the top finds words, phrases, lessons and pages from anywhere. Pin any page with the star beside its title to keep it here.</p>';
+    const mode = (h, c, title, meta, tl) => '<a class="hub hub--mode" href="' + h + '" style="--c:' + c + '"><span class="hub__t"><span class="hub__dot" aria-hidden="true"></span>' + title + '</span><span class="hub__m' + (tl ? ' tl' : '') + '">' + meta + '</span></a>';
+    const sw = (h, title, meta) => '<a class="hub" href="' + h + '"><span class="hub__t">' + title + '</span><span class="hub__m">' + meta + '</span></a>';
+    const dm = App.dailyToday();
+    const resume = nextLesson
+      ? '<div class="resume"><p class="resume__k">Next lesson · ' + esc(nextLesson.level) + '</p><h2 class="resume__t">' + esc(nextLesson.title) + '</h2>' +
+        '<p class="resume__m">' + esc(nextLesson.summary || '') + ' · ' + lessonsDone + '/' + nLessons + ' lessons</p>' +
+        '<div class="progress" aria-hidden="true"><i style="width:' + (nLessons ? Math.round(100 * lessonsDone / nLessons) : 0) + '%"></i></div>' +
+        '<a class="btn primary resume__go" href="#/lessons/' + esc(nextLesson.id) + '">' + (lessonsDone ? 'Continue lesson' : 'Start lesson') + '</a>' +
+        (!s.level ? '<a class="resume__alt" href="#/placement"><span>New here?</span> Take the placement test</a>' : '') + '</div>'
+      : '<div class="resume"><p class="resume__k">All lessons done</p><h2 class="resume__t">Review any lesson</h2><p class="resume__m">' + lessonsDone + '/' + nLessons + ' lessons</p>' +
+        '<div class="progress" aria-hidden="true"><i style="width:100%"></i></div><a class="btn primary resume__go" href="#/lessons">Open lessons</a></div>';
+    el.innerHTML = '<div class="home2">' +
+      '<div><p class="home2__eyebrow">Tagalog for clinicians</p><h1 class="home2__h">Tagalog for everyday life and the psychiatric interview</h1></div>' +
+      '<button type="button" class="home2__search" id="homeSearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search words, phrases, lessons</span></button>' +
+      resume +
+      '<div class="duo">' +
+      '<a class="duo__card" href="' + (due ? '#/flash/due' : '#/flash') + '"><span class="duo__k">Today’s review</span><span class="duo__v"><b>' + due + '</b> cards due</span>' + (streak ? '<span class="duo__s">' + streak + '-day streak</span>' : '') + '</a>' +
+      '<a class="duo__card" href="#/daily"><span class="duo__k">Daily mix · 5 min</span><span class="duo__s">' + (dm != null ? 'Done today: ' + dm + '%. Go again.' : 'Ten mixed questions') + '</span></a></div>' +
+      (pins.length ? '<div><h2 class="home2__label">Pinned</h2><div class="grid">' + pins.map((p) => tile(esc(p.hash), esc(p.sec || 'Pinned'), esc(p.title))).join('') + '</div></div>' : '') +
+      (recent.length ? '<div><h2 class="home2__label">Continue</h2><div class="grid">' + recent.map((r) => tile(esc(r.hash), esc(r.sec || 'Recent'), esc(r.title))).join('') + '</div></div>' : '') +
+      '<div><h2 class="home2__label">Psychiatry Tagalog</h2><div class="hubs hubs--modes">' +
+      mode('#/psych/s/hallucinations', 'var(--sky)', 'Hallucinations', '“May bumubulong ba sa iyo?”', true) +
+      mode('#/psych/s/suicide', 'var(--bad)', 'Suicide risk', 'From ideation to plan') +
+      mode('#/psych/mcases', 'var(--gold)', 'Admission MSE practice', 'Interview, then document') +
+      mode('#/psych/cases', 'var(--good)', 'Case simulations', nCases + ' cases') + '</div>' +
+      '<p class="home2__morewrap"><a class="home2__more" href="#/psych">All ' + nSecs + ' sections and the ward tools ›</a></p></div>' +
+      '<div><h2 class="home2__label">Learn and drill</h2><div class="swipe">' +
+      sw('#/lessons', 'Lessons', nLessons + ' lessons, A1 up') + sw('#/dict', 'Dictionary', 'Words and phrases') +
+      sw('#/verbs', 'Verb trainer', nVerbs + ' verbs') + sw('#/reply', 'Listen and reply', nReply + ' prompts') + '</div></div>' +
+      '<a class="home2__news" href="#/new">' + (isNew ? '<span class="home2__dot" aria-hidden="true"></span>' : '') + '<span>What’s new' + (APP_CHANGELOG[0] ? ': ' + esc(APP_CHANGELOG[0].title) : '') + '</span><span class="home2__see">See ›</span></a>' +
+      '</div>';
+    el.querySelector('#homeSearch').onclick = () => window.openSearch && window.openSearch();
   };
 
   /* ---------- Search results ---------- */
