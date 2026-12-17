@@ -4,6 +4,14 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '3.23.0',
+    date: '2026-12-17',
+    title: 'Save the app for offline use',
+    items: [
+      { type: 'feature', text: 'New Offline copy panel at the bottom of every page, under Back up your data: see whether the whole app is saved on this device, how big it is and whether an update is waiting, then download it (or remove it) in one tap. Once saved, the app opens with no signal.' }
+    ]
+  },
+  {
     version: '3.22.0', date: '2026-12-15', title: 'Easier navigation',
     items: [
       { type: 'feature', text: 'A calmer top bar on phones: the menu button (☰) is back at the left, then Back and Forward, the Usap Tayo name, Search and Aa. The sidebar button and the theme button no longer crowd the bar.' },
