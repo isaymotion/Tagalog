@@ -53,6 +53,7 @@ Version **3.19.0** (2026-11-18): Picture, a ninth game on `#/vocab` (`js/vocab.j
 
 ## Version 3.17.0: practise a lesson, Listen and reply, more words and texts
 
+- **How to Use** (menu > How to Use): short guides to each part of the app, with a guided tour on the real screens. The words and steps are in `data/howto.js`; `js/tour.js` is the shared engine and is the same file in every app.
 - **Practise a lesson** (`js/data/lesson-gaps-1.js` to `-4.js`, new): `window.LESSON_GAPS['<lesson id>'] = [{ q (one ____), en, a, opts (3 or 4), why, voice? } ×10]` for all 76 lessons. View in `js/drills.js` (DRILLS row `lessongaps`): `#/drills/lessongaps` (picker), `?l=<lesson id>`, `?u=<review id>` (10 items from the unit). Best score `state.done.lessonGaps[<id>]` / `['unit:<review id>']`. The lesson-page button comes through `App.lessonLinks`. `App.drillLessonGaps` for tests.
 - **Listen and reply** (`js/reply.js`, `js/data/listen-reply.js`, new): `window.LISTEN_REPLY = [{ id: 'lr-001', lv, clin, who, say, en, opts: [{ tl, en } ×4], a, why }]` (72, ids permanent, append only). Route `#/reply`, NAV key `reply` (string `nav.reply`). Own small runner (each option has a speaker); `App.replyQs(kind, lv, n)` gives runQuiz questions for the daily mix. `state.done.reply['<kind>:<lv>']`, `state.done.reply.miss`, settings `replyKind`, `replyLv`.
 - **Words**: 640 entries appended to `js/data/dict-themes.js` after `# ---- 3.17.0 ----` (2,774 in all), examples in `js/data/examples-7.js` and `-8.js`.

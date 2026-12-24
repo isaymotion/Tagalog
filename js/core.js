@@ -266,7 +266,7 @@
     const words = nq.split(/\s+/).filter(Boolean);
     const out = [];
     App.searchDict(q).slice(0, limit ? 6 : 60).forEach((r) => out.push({ type: 'Dictionary', title: r.e.tl, sub: r.e.en + (r.why ? ' · ' + r.why : ''), route: '#/dict/' + r.e.id, s: r.s + 20 }));
-    IDX.forEach((it) => {
+    IDX.concat((window.HowTo ? HowTo.searchEntries() : []).map((e) => ({ type: 'Guide', title: e.title, sub: '', text: norm(e.title + ' ' + e.text), route: e.href }))).forEach((it) => {
       let s = 0;
       for (const w of words) { const ws = score(it.text, w); if (!ws) { s = 0; break; } s += ws; }
       if (norm(it.title).includes(nq)) s += 40;
