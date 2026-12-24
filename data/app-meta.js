@@ -3,10 +3,10 @@ window.APP_META = {
   name: 'Usap Tayo',
   short: 'Usap Tayo',
   tagline: 'Tagalog for the psychiatric interview',
-  version: '3.23.0',
+  version: '3.23.1',
   kofi: 'https://ko-fi.com/isaymotion',   // support link shown in the footer
   repo: 'Tagalog',
-  updated: 'November 2026',
+  updated: 'December 2026',
   author: 'Isabella Navarro, MD',
   email: 'isaymotion@gmail.com',
   // Institution whose nursing de-escalation checklist and discharge form the app follows (shown on handouts).

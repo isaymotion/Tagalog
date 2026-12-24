@@ -4,6 +4,14 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '3.23.1',
+    date: '2026-12-24',
+    title: 'Small layout fixes',
+    items: [
+      { type: 'correction', text: 'On phones, the name Usap Tayo is no longer cut off in the top bar. In the Mood episode checker, the Mood and Interest labels no longer cover the text beside them. About and What’s New now show December 2026.' }
+    ]
+  },
+  {
     version: '3.23.0',
     date: '2026-12-17',
     title: 'Save the app for offline use',

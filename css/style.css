@@ -645,6 +645,8 @@ details summary { cursor: pointer; }
 .sd-crit.yes { background: color-mix(in srgb, var(--warn-bg) 60%, transparent); margin: 0 -8px; padding-left: 8px; padding-right: 8px; border-radius: 8px; }
 .sd-crit.no { opacity: .8; }
 .sd-num { width: 26px; height: 26px; border-radius: 50%; background: var(--chip); display: grid; place-items: center; font-weight: 700; font-size: .8rem; margin-top: 4px; }
+.sd-num--word { grid-column: 1 / -1; width: auto; justify-self: start; padding: 0 10px; border-radius: 13px; }   /* Mood, Interest: a word, not a letter */
+.sd-num--word + .sd-body { grid-column: 2; }
 .sd-crit.yes .sd-num { background: var(--warn); color: #fff; }
 .sd-body { min-width: 0; }
 .sd-ans { margin-top: 8px; display: inline-flex; }
@@ -1239,3 +1241,13 @@ button.nav-item { width: 100%; border: 0; background: none; font: inherit; color
 .home2__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
 .home2__see { margin-left: auto; font-weight: 700; color: var(--ink); }
 @media (min-width: 900px) { .hubs--modes { grid-template-columns: repeat(4, minmax(0, 1fr)); } .swipe { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; } .swipe > * { flex: 1 1 170px; } }
+
+/* 3.23.1: narrow phones, so the app name fits in the top bar */
+@media (max-width: 430px) {
+  .topbar { gap: 0; padding-left: 8px; padding-right: 8px; }
+  .navbtns { gap: 2px; }
+  .topbar .navbtns .iconbtn { width: 36px; }
+  .brand { gap: 7px; }
+  .brand img { width: 28px; height: 28px; }
+  .brand span { font-size: 1.06rem; }
+}
