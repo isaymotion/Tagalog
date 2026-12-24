@@ -245,7 +245,7 @@ The clips are made by the GitHub Actions job **Build Tagalog audio pack** (`.git
 2. Choose **Build Tagalog audio pack** → **Run workflow**. Pick the voice (Blessica, female; Angelo, male) and rate, then **Run workflow**.
 3. In about 10–20 minutes the job commits roughly 3,000 MP3 clips (about 40 MB) to `audio/`. The app uses them automatically.
 
-The job also runs by itself whenever files in `js/data/` change, so new phrases get audio. To change the voice for everything, run it with **Re-record every clip** ticked.
+The job also runs by itself whenever files in `js/data/` change, so new phrases get audio. It also records lines other apps play from this pack: `tools/extra-texts/msetrainer.txt` (MSE Trainer) and `tools/extra-texts/cbt3.txt` (CBT Session Guide, made by `tools/voice_lines.py` in the CBT3 repo). To change the voice for everything, run it with **Re-record every clip** ticked.
 
 How it works: `tools/collect-texts.js` lists every Tagalog string the app can speak; `tools/make_audio_pack.py` records each one (file name = hash of the text, see `js/audio-key.js`) and writes `audio/manifest.json`. The default engine is Microsoft's neural Filipino voices via the open-source `edge-tts` client, an unofficial client of Microsoft's free Read Aloud service, fine for a free educational app but not a paid API. The script also supports Meta's open MMS Tagalog model (`--engine mms`, CC BY-NC 4.0), which is lower quality but fully open.
 
