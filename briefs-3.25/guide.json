@@ -1,0 +1,45 @@
+{
+  "tips": [
+    { "lv": "A1", "text": "Ten minutes a day is enough. Watch a lesson explained in English, then replay one short stretch of Tagalog and say it aloud. You are training your ear, not trying to follow everything." },
+    { "lv": "A2", "text": "Choose short clips with pictures: a children's programme, a cooking video, a news clip about the weather. Listen once without captions, then again with them. Tick off small words in the Ear guide as you hear them." },
+    { "lv": "B1", "text": "Follow one news story for a week: watch the evening news clip, then read the same story in a Filipino newspaper. Write down three words a day and look them up here." },
+    { "lv": "B2", "text": "Move to talk made for Filipinos: documentaries, radio call-in programmes and podcasts. Notice when speakers switch to English and which Tagalog words they keep. That is how many patients will speak." },
+    { "lv": "Native", "text": "Listen to AM radio and health programmes at full speed, without captions. Replay what you missed, then say the gist aloud in Tagalog as if handing over to a colleague." }
+  ],
+  "guide": {
+    "intro": "Two tools for listening to real speech: the short forms people say in place of the full words you learned, and word lists to tick off as you hear them.",
+    "contrastTitle": "What you read and what you hear",
+    "contrastNote": "Everyday speech shortens many common words. Both forms are correct. Write the full form in notes and expect the short one from patients and on radio. The lesson Spoken short forms has more.",
+    "contrastHead": ["Full form", "What you hear", "English"],
+    "contrast": [
+      ["hindi", "di", "not, no"],
+      ["huwag", "wag", "do not"],
+      ["mayroon", "meron", "there is, has"],
+      ["kaunti", "konti", "a little"],
+      ["paano", "pano", "how"],
+      ["bakit", "bat", "why"],
+      ["saan", "san", "where"],
+      ["kailan", "kelan", "when"],
+      ["ganoon", "ganun", "like that"],
+      ["iyon", "yon, yun", "that (far)"],
+      ["iyan", "yan", "that (near you)"],
+      ["siya", "sya", "he, she"],
+      ["niya", "nya", "his, her; by him, by her"],
+      ["at saka", "tsaka", "and also, and then"],
+      ["noong", "nung", "when (past), last"],
+      ["puwede", "pwede", "can, may"],
+      ["dalawa", "dalwa", "two"],
+      ["kaniya", "kanya", "his, hers"]
+    ],
+    "listenTitle": "Listen for these words",
+    "listenNote": "Tap the circle when you hear a word in real speech. Each word opens its dictionary entry. Start with the first list: those words come up in almost every sentence.",
+    "listen": [
+      { "title": "Small words in every sentence", "lv": "A1", "words": ["po", "opo", "oo", "hindi", "wala", "mayroon", "na", "pa", "lang", "naman", "nga", "daw", "kasi", "pala", "ba", "din", "sana", "yata", "muna"] },
+      { "title": "Joining words", "lv": "A2", "words": ["pero", "kaya", "tapos", "habang", "kapag", "kung", "dahil", "para", "bago", "pagkatapos", "kahit"] },
+      { "title": "Time words", "lv": "A2", "words": ["ngayon", "kanina", "mamaya", "kahapon", "bukas", "umaga", "tanghali", "hapon", "gabi", "araw", "linggo", "buwan", "taon", "palagi", "minsan"] },
+      { "title": "Feelings", "lv": "A2", "words": ["masaya", "malungkot", "galit", "takot", "pagod", "gutom", "hiya", "awa", "inis", "kaba", "tuwa", "lungkot"] },
+      { "title": "On the news", "lv": "B1", "words": ["ulat", "bagyo", "baha", "lindol", "sunog", "pulis", "gobyerno", "pangulo", "halalan", "presyo", "trapiko"] },
+      { "title": "Health talk", "lv": "B1", "clin": true, "words": ["sakit", "gamot", "ospital", "doktor", "nars", "pasyente", "lagnat", "ubo", "bakuna", "tulog", "isip", "damdamin", "tulong"] }
+    ]
+  }
+}

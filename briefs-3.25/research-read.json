@@ -1,0 +1,622 @@
+{
+ "checkedOn": "2026-12-30",
+ "sources": [
+  {
+   "g": "r-learn",
+   "kind": "site",
+   "title": "SEAsite Tagalog (Northern Illinois University)",
+   "url": "https://seasite.niu.edu/tagalog/Tagalog_mainpage.htm",
+   "lv": [
+    "A1",
+    "B2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "A university site with beginner and intermediate lessons, grammar notes, proverbs, riddles and short readings. The design is old and some audio or interactive parts may not run on a phone.",
+   "tip": "Start with the grammar pages, then try one reading lesson a week.",
+   "opened": true,
+   "how": "fetched; stored copy; section list of the Tagalog main page"
+  },
+  {
+   "g": "r-learn",
+   "kind": "site",
+   "title": "SEAsite Thematic Lessons",
+   "url": "https://seasite.niu.edu/Tagalog/themes/ThematicLessons.htm",
+   "lv": [
+    "A1",
+    "A2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "Two beginner lesson sets built around everyday tasks such as greetings, family, likes, requests and telling time.",
+   "tip": "Repeat each dialogue aloud before doing the exercises.",
+   "opened": true,
+   "how": "fetched; stored copy; lists Beginning Tagalog 1 and 2"
+  },
+  {
+   "g": "r-learn",
+   "kind": "site",
+   "title": "Peace Corps Tagalog materials (FSI Language Courses)",
+   "url": "https://www.fsi-language-courses.org/tagalog/courses/peace-corps-tagalog-materials",
+   "lv": [
+    "A1",
+    "B1"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "Downloadable PDF course packets written for Peace Corps volunteers. The hosting site is private, not a government site, and says the material is public domain.",
+   "tip": "Use the dialogues for role play with a Filipino colleague.",
+   "opened": true,
+   "how": "fetched; page title Peace Corps Tagalog Materials; four PDFs listed"
+  },
+  {
+   "g": "r-learn",
+   "kind": "site",
+   "title": "Wikibooks Tagalog Phrasebook",
+   "url": "https://en.wikibooks.org/wiki/Tagalog/Phrasebook",
+   "lv": [
+    "A1",
+    "A1"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "A short volunteer-written list of greetings, titles, farewells and polite phrases. It is small and unfinished.",
+   "tip": "Learn the polite forms first, since patients notice them.",
+   "opened": true,
+   "how": "fetched; stored copy; phrasebook sections listed"
+  },
+  {
+   "g": "r-learn",
+   "kind": "site",
+   "title": "Wikivoyage Filipino phrasebook",
+   "url": "https://en.wikivoyage.org/wiki/Filipino_phrasebook",
+   "lv": [
+    "A1",
+    "A2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "A travel phrasebook with pronunciation notes and common expressions. Anyone can edit it.",
+   "tip": "Read the pronunciation part before memorising phrases.",
+   "opened": false,
+   "how": "WebFetch returned url_not_found; page confirmed only by its listing in web search results, so content not checked"
+  },
+  {
+   "g": "r-ref",
+   "kind": "site",
+   "title": "KWF Diksiyonaryo ng Wikang Filipino",
+   "native": "KWF Diksiyonaryo ng Wikang Filipino",
+   "url": "https://kwfdiksiyonaryo.ph/",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "The online monolingual dictionary of the Komisyon sa Wikang Filipino, the government language commission.",
+   "tip": "Check the accent marks here when you are unsure how to stress a word.",
+   "opened": true,
+   "how": "fetched; title KWF Diksiyonaryo ng Wikang Filipino"
+  },
+  {
+   "g": "r-ref",
+   "kind": "site",
+   "title": "Diksiyonaryo.ph",
+   "url": "https://diksiyonaryo.ph/",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "A Filipino-language dictionary that you browse letter by letter. The home page does not name its publisher.",
+   "tip": "Try reading a definition in Filipino before looking up the English.",
+   "opened": true,
+   "how": "fetched; title Diksiyonaryo.ph; A to Z browsing, no search box seen"
+  },
+  {
+   "g": "r-ref",
+   "kind": "site",
+   "title": "Tagalog.com Dictionary",
+   "url": "https://www.tagalog.com/dictionary/lungkot",
+   "lv": [
+    "A1",
+    "B2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "A Tagalog and English dictionary whose entries show stress marks, related word forms and example sentences.",
+   "tip": "Look at the related forms to see how one root changes.",
+   "opened": true,
+   "how": "fetched; entry for lungkot with five examples"
+  },
+  {
+   "g": "r-ref",
+   "kind": "site",
+   "title": "Wiktionary: Tagalog lemmas",
+   "url": "https://en.wiktionary.org/wiki/Category:Tagalog_lemmas",
+   "lv": [
+    "A2",
+    "Native"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "An index of Tagalog headwords with English definitions, often with pronunciation and root information. It is volunteer-written.",
+   "tip": "Use it to trace the root of a long verb form.",
+   "opened": false,
+   "how": "WebFetch returned url_not_found; confirmed by web search listing Category:Tagalog lemmas - Wiktionary"
+  },
+  {
+   "g": "r-ref",
+   "kind": "site",
+   "title": "Tagalog Wikipedia",
+   "native": "Wikipedia, ang malayang ensiklopedya",
+   "url": "https://tl.wikipedia.org/wiki/Unang_Pahina",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "The volunteer encyclopedia in Tagalog. Quality and length differ a lot between articles.",
+   "tip": "Read the Tagalog article on a topic you already know well in English.",
+   "opened": false,
+   "how": "WebFetch returned url_not_found; confirmed by web search listing of the Unang Pahina"
+  },
+  {
+   "g": "r-ref",
+   "kind": "site",
+   "title": "KWF Manwal sa Masinop na Pagsulat",
+   "url": "https://kwfwikaatkultura.ph/wp-content/uploads/2024/05/Manwal-sa-Masinop-na-Pagsulat.pdf",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "The language commission's 2014 manual on careful writing and spelling in Filipino, as a PDF.",
+   "tip": "Treat it as a reference for spelling questions rather than reading it through.",
+   "opened": true,
+   "how": "fetched; PDF of the KWF manual, 2014"
+  },
+  {
+   "g": "r-kids",
+   "kind": "reader",
+   "title": "StoryWeaver stories in Filipino",
+   "url": "https://storyweaver.org.in/en/stories?language=Filipino",
+   "lv": [
+    "A1",
+    "B1"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "A free library of illustrated children's books, filtered here to Filipino.",
+   "tip": "Start at the lowest reading level and read each book twice.",
+   "opened": true,
+   "how": "fetched (stored copy); title shown but the story list loads by script; URL taken from web search results"
+  },
+  {
+   "g": "r-kids",
+   "kind": "reader",
+   "title": "Ang Mahal kong Pamilya (StoryWeaver)",
+   "url": "https://storyweaver.org.in/en/stories/467091-i-love-my-family",
+   "lv": [
+    "A1",
+    "A2"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "A short picture story about family, useful as a first whole book in Filipino.",
+   "tip": "Note the family words and use them to describe your own.",
+   "opened": true,
+   "how": "fetched; story title page; level and licence not shown"
+  },
+  {
+   "g": "r-kids",
+   "kind": "reader",
+   "title": "Bloom Library, Tagalog books",
+   "url": "https://bloomlibrary.org/language:tl",
+   "lv": [
+    "A1",
+    "B1"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "A library of openly shared books for new readers, with a page for Tagalog.",
+   "tip": "Pick picture books and cover the pictures on a second reading.",
+   "opened": true,
+   "how": "fetched; title Bloom Library: Home; book list needs JavaScript so it was not seen"
+  },
+  {
+   "g": "r-kids",
+   "kind": "reader",
+   "title": "DepEd Learning Portal (LRMDS)",
+   "url": "https://lrmds.deped.gov.ph/",
+   "lv": [
+    "A2",
+    "B2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "The Department of Education portal, which includes storybooks and reading materials in Filipino. Some items may ask for an account.",
+   "tip": "Search by grade level and subject Filipino.",
+   "opened": true,
+   "how": "fetched; title DepEd Learning Portal"
+  },
+  {
+   "g": "r-kids",
+   "kind": "reader",
+   "title": "Si Lila at ang iba't ibang Kultura ng Pag-asa (DepEd)",
+   "url": "https://lrmds.deped.gov.ph/detail/26229",
+   "lv": [
+    "B1",
+    "B2"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "A reading-comprehension story in Filipino from the DepEd portal.",
+   "tip": "Summarise it aloud in three sentences after reading.",
+   "opened": true,
+   "how": "fetched; item page with View and Download; login need not stated"
+  },
+  {
+   "g": "r-news",
+   "kind": "news",
+   "title": "Balita",
+   "url": "https://balita.mb.com.ph/",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "The Filipino-language news site of the Manila Bulletin group.",
+   "tip": "Read one short local story a day and list five new words.",
+   "opened": true,
+   "how": "fetched; title Balita - Philippine News; no paywall seen"
+  },
+  {
+   "g": "r-news",
+   "kind": "news",
+   "title": "Pilipino Star Ngayon",
+   "url": "https://www.philstar.com/pilipino-star-ngayon",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "A daily Filipino news section on Philstar with national, opinion and sports stories.",
+   "tip": "Read the headline and first two paragraphs, which carry the main facts.",
+   "opened": true,
+   "how": "fetched; stories dated 2026-12-30"
+  },
+  {
+   "g": "r-news",
+   "kind": "news",
+   "title": "Pang-Masa",
+   "url": "https://www.philstar.com/pang-masa",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": false,
+   "en": "A tabloid on Philstar written in everyday Filipino with some English. Crime and showbiz stories can be graphic.",
+   "tip": "Use it for colloquial words you will hear from patients.",
+   "opened": true,
+   "how": "fetched; stories dated 2026-12-30"
+  },
+  {
+   "g": "r-news",
+   "kind": "news",
+   "title": "GMA Balitambayan",
+   "url": "https://www.gmanetwork.com/news/balitambayan/balita/",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "GMA News stories in Filipino, mostly short and close to broadcast speech.",
+   "tip": "Pair a story with a GMA news video on the same event.",
+   "opened": true,
+   "how": "fetched; stored copy; latest story 2026-12-29"
+  },
+  {
+   "g": "r-news",
+   "kind": "news",
+   "title": "Abante",
+   "url": "https://www.abante.com.ph/",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": false,
+   "en": "A Filipino tabloid with news, opinion, showbiz and sports, mixing in English words.",
+   "tip": "Good for slang, but do not copy its tone at work.",
+   "opened": true,
+   "how": "fetched; the stored copy was old (2018 stories); web search shows 2026 front pages on the same site"
+  },
+  {
+   "g": "r-health",
+   "kind": "site",
+   "title": "MedlinePlus: Health Information in Tagalog",
+   "url": "https://medlineplus.gov/languages/tagalog.html",
+   "lv": [
+    "B1",
+    "B2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": true,
+   "en": "A US National Library of Medicine index of patient handouts in Tagalog, mostly on physical health and vaccines. Anxiety is the only mental health topic listed.",
+   "tip": "Open the English and Tagalog versions side by side.",
+   "opened": true,
+   "how": "fetched; title Health Information in Tagalog"
+  },
+  {
+   "g": "r-health",
+   "kind": "site",
+   "title": "Embrace fact sheet on depression (Filipino)",
+   "native": "Malubhang Kalungkutan (Depression)",
+   "url": "https://embracementalhealth.org.au/images/translated-information/depression/embrace-fact-sheet_what-is-depression-filipino.pdf",
+   "lv": [
+    "B1",
+    "B2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": true,
+   "en": "A patient fact sheet on depression from an Australian government-funded multicultural mental health program. Services named in it are Australian.",
+   "tip": "Borrow its plain wording when explaining symptoms.",
+   "opened": true,
+   "how": "fetched; PDF title Malubhang Kalungkutan (Depression)"
+  },
+  {
+   "g": "r-health",
+   "kind": "site",
+   "title": "Embrace fact sheet on anxiety (Filipino)",
+   "native": "Pag-aalala (Anxiety)",
+   "url": "https://embracementalhealth.org.au/images/translated-information/anxiety/embrace-fact-sheet_what-is-anxiety-filipino.pdf",
+   "lv": [
+    "B1",
+    "B2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": true,
+   "en": "The companion fact sheet on anxiety from the same Australian program.",
+   "tip": "Note how it keeps some clinical terms in English.",
+   "opened": true,
+   "how": "fetched; PDF title Pag-aalala (Anxiety)"
+  },
+  {
+   "g": "r-health",
+   "kind": "site",
+   "title": "WHO stress guide, Filipino translation (hosted by DepEd)",
+   "native": "Mga Mahalagang Gawin Pag Nakakaranas ng Stress",
+   "url": "https://lusog-isip.deped.gov.ph/wp-content/uploads/2022/11/DWMTS-Filipino.pdf",
+   "lv": [
+    "B1",
+    "B2"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": true,
+   "en": "An illustrated self-help guide translated from WHO's Doing What Matters in Times of Stress. The file says WHO did not make the translation and is not responsible for it.",
+   "tip": "Practise reading one grounding exercise aloud as if guiding a patient.",
+   "opened": true,
+   "how": "fetched; stored copy; Filipino PDF with WHO translation disclaimer"
+  },
+  {
+   "g": "r-health",
+   "kind": "site",
+   "title": "Medicare Mental Health Check In fact sheet (Filipino)",
+   "native": "Libreng suporta sa kalusugang pangkaisipan na online",
+   "url": "https://www.medicarementalhealthcheckin.gov.au/sites/default/files/2026-06/free-digital-mental-health-support-ups-downs-factsheet_filipino.pdf",
+   "lv": [
+    "B1",
+    "B2"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": true,
+   "en": "An Australian government sheet about a free online mental health support service. The service itself is for people in Australia.",
+   "tip": "Useful for the words for support, referral and feelings.",
+   "opened": true,
+   "how": "fetched; PDF title begins Libreng suporta sa kalusugang pangkaisipan"
+  },
+  {
+   "g": "r-health",
+   "kind": "site",
+   "title": "headspace: tips for a healthy headspace (Filipino)",
+   "native": "mga tip para sa isang healthy headspace",
+   "url": "https://headspace.org.au/assets/Translated-Factsheets/tips-for-a-healthy-headspace-translated/Headspace_tips-for-a-healthy-headspace_Factsheet_V2_Filipino_web_v2.pdf",
+   "lv": [
+    "A2",
+    "B1"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": true,
+   "en": "A youth mental health sheet on everyday self-care from Australia's headspace foundation, with many English words.",
+   "tip": "Good model for talking with teenagers in natural mixed speech.",
+   "opened": true,
+   "how": "fetched; stored copy; PDF heading in Filipino"
+  },
+  {
+   "g": "r-health",
+   "kind": "site",
+   "title": "Washington State DOH: 988 Lifeline (Tagalog)",
+   "native": "988 na Lifeline laban sa Pagpapakamatay at Krisis",
+   "url": "https://doh.wa.gov/tl/you-and-your-family/injury-and-violence-prevention/suicide-prevention/988-na-lifeline-laban-sa-pagpapakamatay-krisis",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": true,
+   "en": "A US state health page explaining the 988 crisis line. It says live service is in English, Spanish and sign language, with interpreters for other languages. 988 does not serve callers in the Philippines.",
+   "tip": "Read it for crisis vocabulary only; in the Philippines use the NCMH hotline 1553.",
+   "opened": true,
+   "how": "fetched; stored copy; Tagalog page"
+  },
+  {
+   "g": "r-faith",
+   "kind": "reader",
+   "title": "Magandang Balita Biblia (2005) on Bible.com",
+   "native": "Magandang Balita Biblia",
+   "url": "https://www.bible.com/bible/144/GEN.1.MBB05",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "The Philippine Bible Society translation, read free on YouVersion (copyright 2005). Version 144 lists the deuterocanonical books on YouVersion's version page.",
+   "tip": "Read a passage you already know in English.",
+   "opened": true,
+   "how": "fetched; Genesis 1 with PBS copyright line; deuterocanon list seen on https://www.bible.com/bn/versions/144"
+  },
+  {
+   "g": "r-faith",
+   "kind": "reader",
+   "title": "Magandang Balita Biblia with Deuterocanon on Bible Gateway",
+   "url": "https://www.biblegateway.com/versions/Magandang-Balita-Biblia-Deuterocanon-MBBTAG-DC",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "The same Philippine Bible Society translation in an edition that includes the deuterocanonical books. This is the version information page with links to each book.",
+   "tip": "Use it to reach Tobit, Sirach and the other deuterocanonical books.",
+   "opened": true,
+   "how": "fetched; partial page; publisher Philippine Bible Society; book list includes Tobit and Maccabees"
+  },
+  {
+   "g": "r-faith",
+   "kind": "reader",
+   "title": "VeritasPH daily readings (Radyo Veritas 846)",
+   "native": "Daily Readings",
+   "url": "https://www.veritasph.net/program_category/daily-readings/",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "Daily Mass readings and reflections in Tagalog from the Catholic broadcaster Radyo Veritas. Page headings are partly English, and the Bible translation used was not checked.",
+   "tip": "Read the day's Gospel before or after Mass.",
+   "opened": true,
+   "how": "fetched; latest entry seen was 2026-11-05, so check that it is current"
+  }
+ ],
+ "lookup": {
+  "candidates": [
+   {
+    "label": "Tagalog.com Dictionary",
+    "pattern": "https://www.tagalog.com/dictionary/",
+    "tested": "https://www.tagalog.com/dictionary/lungkot",
+    "worked": true
+   },
+   {
+    "label": "Glosbe Tagalog-English",
+    "pattern": "https://glosbe.com/tl/en/",
+    "tested": "https://glosbe.com/tl/en/lungkot",
+    "worked": true
+   },
+   {
+    "label": "KWF Diksiyonaryo (Filipino only)",
+    "pattern": "https://kwfdiksiyonaryo.ph/?query=",
+    "tested": "https://kwfdiksiyonaryo.ph?query=lungkot",
+    "worked": false,
+    "note": "Pattern appears in links on the home page, but the fetch tool refused it (robots_disallowed), so it is untested rather than known broken."
+   }
+  ]
+ },
+ "rejected": [
+  {
+   "what": "Let's Read (The Asia Foundation)",
+   "url": "https://www.letsreadasia.org/book/ang-araw-at-ang-hangin?bookLang=4901808300359680",
+   "why": "Page renders by script; title, language and level could not be confirmed. Worth a manual browser check."
+  },
+  {
+   "what": "Global Digital Library",
+   "why": "Filipino or Tagalog books not confirmed on the pages read."
+  },
+  {
+   "what": "NCCA Kuwentong Supling",
+   "why": "Only the introduction and project pages confirmed, no Tagalog story file."
+  },
+  {
+   "what": "SEAsite short stories and Aesop fables pages",
+   "why": "Fetch failed (robots rules unreadable)."
+  },
+  {
+   "what": "learningtagalog.com",
+   "why": "Appears to be a paid course; no free lessons confirmed."
+  },
+  {
+   "what": "Rappler Filipino section; Philippine News Agency Filipino section",
+   "why": "No Filipino section confirmed."
+  },
+  {
+   "what": "NCMH home and contact pages",
+   "url": "https://ncmh.gov.ph/contact-us/",
+   "why": "Contact page fetch failed (client_error); home page is not in Filipino and showed no hotline. Hotline 1553 and 1800-1888-1553 confirmed via the English PIA article https://pia.gov.ph/news/luzon/doh-mental-health-programs-crisis-hotlines-available-this-undas/ (2025-10-28)."
+  },
+  {
+   "what": "DOH / Healthy Pilipinas Filipino mental health page",
+   "why": "None confirmed; caro.doh.gov.ph fetch failed."
+  },
+  {
+   "what": "WHO Philippines Filipino page",
+   "why": "None found apart from the DepEd-hosted translation."
+  },
+  {
+   "what": "NSW Transcultural Mental Health Centre Filipino library",
+   "why": "robots_disallowed."
+  },
+  {
+   "what": "Health Translations Victoria depression sheet",
+   "why": "Tagalog availability not shown."
+  },
+  {
+   "what": "KWF Ortograpiyang Pambansa PDF",
+   "url": "https://kwf.gov.ph/wp-content/uploads/Ortograpiyang_Pambansa_1.pdf",
+   "why": "client_error; the KWF Manwal is listed instead."
+  },
+  {
+   "what": "Vatican pages in Filipino; Philippine Bible Society own online Bible page",
+   "why": "Not found."
+  }
+ ]
+}

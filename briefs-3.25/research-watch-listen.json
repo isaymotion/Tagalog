@@ -1,0 +1,643 @@
+{
+ "checkedOn": "2026-12-30",
+ "sources": [
+  {
+   "g": "w-learn",
+   "kind": "youtube",
+   "title": "Talk to Me in Tagalog",
+   "url": "https://www.youtube.com/@TalkToMeInTagalog",
+   "lv": [
+    "A1",
+    "B1"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "Grammar, vocabulary, everyday phrases and pronunciation lessons for English speakers, mostly at beginner level.",
+   "tip": "Pick one grammar point a week and say each example aloud before the teacher does.",
+   "opened": true,
+   "how": "fetched channel/UCcqzBLPXJaVXBQWD0FF04DA: name Talk to Me in Tagalog, handle @TalkToMeInTagalog"
+  },
+  {
+   "g": "w-learn",
+   "kind": "youtube",
+   "title": "Learn Tagalog with Fides",
+   "url": "https://www.youtube.com/@LearnTagalogwithFides",
+   "lv": [
+    "A1",
+    "B1"
+   ],
+   "speaks": "tl+en",
+   "cc": "en",
+   "cost": "free",
+   "clin": false,
+   "en": "Lessons by Fides Ayuste, a language teacher based in France, subtitled in Tagalog, English and French.",
+   "tip": "Watch with English subtitles first, then switch to Tagalog subtitles on the second viewing.",
+   "opened": true,
+   "how": "fetched channel/UCONrz2yl94NVTzy8ZQq7znQ: name, handle, description mentioning subtitles"
+  },
+  {
+   "g": "w-learn",
+   "kind": "youtube",
+   "title": "Learn Filipino with FilipinoPod101.com",
+   "url": "https://www.youtube.com/@FilipinoPod101",
+   "lv": [
+    "A1",
+    "B1"
+   ],
+   "speaks": "tl+en",
+   "cost": "free+paid",
+   "clin": false,
+   "en": "Video lessons on vocabulary, listening and everyday conversation from a commercial course provider. The full course on its website has paid tiers.",
+   "tip": "Use the short vocabulary and listening videos for quick review between shifts.",
+   "opened": true,
+   "how": "fetched channel/UCEul3aIysbBBqaRaVDFKUrg: name and handle @FilipinoPod101"
+  },
+  {
+   "g": "w-learn",
+   "kind": "youtube",
+   "title": "Learn with Reymund",
+   "url": "https://www.youtube.com/@LearnwithReymund",
+   "lv": [
+    "A1",
+    "A2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "A Tagalog teacher's phrase lessons, made so students can memorise them before speaking practice. He also offers private classes.",
+   "tip": "Memorise one video's key phrases and use them with a colleague the same day.",
+   "opened": true,
+   "how": "fetched channel/UCH0WBpYjhBSgxkD4vaY2-GA: name, handle and description"
+  },
+  {
+   "g": "w-learn",
+   "kind": "youtube",
+   "title": "Speak Tagalog with JC",
+   "url": "https://www.youtube.com/@SpeakTagalogWithJC",
+   "lv": [
+    "A1",
+    "A2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "Grammar and vocabulary videos for English speakers who are just starting Tagalog.",
+   "tip": "Use it to look up one grammar point that confused you at work.",
+   "opened": true,
+   "how": "fetched channel/UCR8d-flzYs9jCxTKC0IgyOQ: name, handle, description"
+  },
+  {
+   "g": "w-easy",
+   "kind": "youtube",
+   "title": "Comprehensible Filipino",
+   "url": "https://www.youtube.com/channel/UCodY7SW0NNsPsrafaF_NJHw",
+   "lv": [
+    "A1",
+    "B1"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "Videos built on comprehensible input, meant to be followed from easier to harder without translating. The channel also asks for optional support.",
+   "tip": "Start with the easiest videos and watch the pictures and gestures instead of pausing to translate.",
+   "opened": true,
+   "how": "fetched channel page: Comprehensible Filipino (@Comprehensible_Filipino)"
+  },
+  {
+   "g": "w-easy",
+   "kind": "youtube",
+   "title": "Knowledge Channel",
+   "url": "https://www.youtube.com/@knowledgechannelorg",
+   "lv": [
+    "A2",
+    "B2"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": false,
+   "en": "School lessons and children's educational shows from a Philippine foundation. Some subjects are taught in English, so choose the Filipino ones.",
+   "tip": "Choose early-grade Filipino lessons and replay one until you can retell it in three sentences.",
+   "opened": false,
+   "how": "official site knowledgechannel.org/platforms (fetched) links to this exact YouTube URL"
+  },
+  {
+   "g": "w-easy",
+   "kind": "youtube",
+   "title": "DepEd TV Channel - Kindergarten",
+   "url": "https://www.youtube.com/channel/UCcD76ccsKkl_P7LieysWwSA",
+   "lv": [
+    "A2",
+    "B1"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": false,
+   "en": "Kindergarten early-literacy lessons tagged with DepEd curriculum terms. The page does not say who runs it, so treat its official status as unconfirmed.",
+   "tip": "Sing or repeat along to build basic words and classroom phrases.",
+   "opened": true,
+   "how": "fetched channel page; DepEd ownership NOT confirmed"
+  },
+  {
+   "g": "w-easy",
+   "kind": "youtube",
+   "title": "Papa Jedder: Acquire Tagalog the Natural Way",
+   "url": "https://www.youtube.com/playlist?list=PLdXZinJ2vW5b8bH1ZI40IlFW4NyQAo5lS",
+   "yt": {
+    "list": "PLdXZinJ2vW5b8bH1ZI40IlFW4NyQAo5lS"
+   },
+   "lv": [
+    "A1",
+    "B1"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "A playlist of comprehensible input videos from the channel Learn Filipino with Papa Jedder, 29 videos when checked.",
+   "tip": "Watch in order and keep your eyes on the pictures rather than looking words up.",
+   "opened": true,
+   "how": "fetched playlist page: title and owner"
+  },
+  {
+   "g": "w-easy",
+   "kind": "youtube",
+   "title": "Comprehensible Tagalog Podcast (YouTube)",
+   "url": "https://www.youtube.com/@comprehensibletagalogpodcast",
+   "lv": [
+    "A2",
+    "B2"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "A tutor speaks only Tagalog about culture and everyday life, for learners. Subtitles and transcripts are offered on the show's website.",
+   "tip": "Listen first without text, then check the transcript for what you missed.",
+   "opened": true,
+   "how": "fetched channel page: name, handle, description"
+  },
+  {
+   "g": "w-news",
+   "kind": "youtube",
+   "title": "GMA Integrated News",
+   "url": "https://www.youtube.com/@gmanews",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "GMA's official news channel, carrying 24 Oras reports and other newscasts in Filipino.",
+   "tip": "Take one two-minute report, note the who, what and where, then replay it.",
+   "opened": false,
+   "how": "search result showed exact URL with title 'GMA Integrated News - YouTube'"
+  },
+  {
+   "g": "w-news",
+   "kind": "youtube",
+   "title": "ABS-CBN News",
+   "url": "https://www.youtube.com/@abscbnnews",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "ABS-CBN's official news channel, including TV Patrol reports. Some of its programmes are in English.",
+   "tip": "Pick TV Patrol clips and read the headline first so you can predict the vocabulary.",
+   "opened": false,
+   "how": "search result showed exact URL with title 'ABS-CBN News - YouTube'; fetch was rate limited"
+  },
+  {
+   "g": "w-news",
+   "kind": "youtube",
+   "title": "PTV Philippines",
+   "url": "https://www.youtube.com/@ptvph",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": false,
+   "en": "The official channel of the government television network, with Filipino and English newscasts and official briefings.",
+   "tip": "Choose the Filipino bulletins and treat them as government announcements when weighing content.",
+   "opened": true,
+   "how": "fetched channel page: PTV Philippines, official channel of People's Television Network"
+  },
+  {
+   "g": "w-news",
+   "kind": "youtube",
+   "title": "News5Everywhere",
+   "url": "https://www.youtube.com/@News5Everywhere",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "TV5's news channel, with Frontline reports and other current affairs mostly in Filipino.",
+   "tip": "Follow the same story here and on another network to hear the key words twice.",
+   "opened": false,
+   "how": "search result showed exact URL with title 'News5Everywhere - YouTube'; fetch failed"
+  },
+  {
+   "g": "w-life",
+   "kind": "youtube",
+   "title": "GMA Public Affairs (I-Witness)",
+   "url": "https://www.youtube.com/playlist?list=PLk250GTsLEssyMmQgMJekcNfPFBIafvUr",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "yt": {
+    "list": "PLk250GTsLEssyMmQgMJekcNfPFBIafvUr"
+   },
+   "cost": "free",
+   "clin": false,
+   "en": "Full episodes of GMA's documentary series about ordinary Filipino lives and communities.",
+   "tip": "Watch in ten-minute pieces and summarise each piece aloud in Tagalog.",
+   "opened": true,
+   "how": "fetched playlist page: I-Witness (Full episodes), owner GMA Public Affairs"
+  },
+  {
+   "g": "w-life",
+   "kind": "youtube",
+   "title": "Kapuso Mo, Jessica Soho (full episodes)",
+   "url": "https://www.youtube.com/playlist?list=PLk250GTsLEssZKpsfoHEMY-YuRsHrUOzB",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "yt": {
+    "list": "PLk250GTsLEssZKpsfoHEMY-YuRsHrUOzB"
+   },
+   "cost": "free",
+   "clin": false,
+   "en": "A magazine programme of human-interest, food, travel and health stories from around the Philippines.",
+   "tip": "Pick a food or travel segment and listen for how people describe things casually.",
+   "opened": true,
+   "how": "fetched playlist page: Kapuso Mo, Jessica Soho (Full Episode), owner GMA Public Affairs"
+  },
+  {
+   "g": "w-life",
+   "kind": "youtube",
+   "title": "Judy Ann's Kitchen",
+   "url": "https://www.youtube.com/@JudyAnnsKitchen",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": false,
+   "en": "Actress Judy Ann Santos cooks at home and talks through the recipes in everyday Filipino and English.",
+   "tip": "Learn the kitchen verbs by pausing after each step and saying what she did.",
+   "opened": false,
+   "how": "search result showed exact URL titled 'Judy Ann's Kitchen - YouTube'; language share from general knowledge, check once"
+  },
+  {
+   "g": "w-life",
+   "kind": "youtube",
+   "title": "DOSTv",
+   "url": "https://www.youtube.com/@DOSTvPH",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": false,
+   "en": "The science department's channel, with popular science programmes made for Filipino audiences.",
+   "tip": "Choose short segments on a topic you know and note how technical terms are borrowed or translated.",
+   "opened": false,
+   "how": "official site dostv.ph/about (fetched) links to this exact YouTube URL"
+  },
+  {
+   "g": "w-health",
+   "kind": "youtube",
+   "title": "Department of Health (Philippines)",
+   "url": "https://www.youtube.com/channel/UChZQaAATaHjT_wG-kac3qfA",
+   "lv": [
+    "B1",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": true,
+   "en": "The national health department's channel with public health advisories, campaigns and briefings.",
+   "tip": "Collect the plain-language words used to explain illness and prevention to patients.",
+   "opened": false,
+   "how": "search result showed this channel id URL titled 'Department of Health (Philippines) - YouTube'"
+  },
+  {
+   "g": "w-health",
+   "kind": "youtube",
+   "title": "PMHA Official",
+   "native": "Philippine Mental Health Association",
+   "url": "https://www.youtube.com/channel/UCvZjwCE8FucFXNrcGjgPz_w",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": true,
+   "en": "Talks and awareness videos from a long-standing Philippine mental health NGO.",
+   "tip": "Note how speakers name feelings and symptoms in everyday words.",
+   "opened": false,
+   "how": "official site pmha.org.ph (fetched) links to this exact YouTube channel URL"
+  },
+  {
+   "g": "w-health",
+   "kind": "youtube",
+   "title": "MentalHealthPH",
+   "url": "https://www.youtube.com/mentalhealthph",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": true,
+   "en": "Videos from a youth-led advocacy group about mental health awareness and support, mixing English and Filipino.",
+   "tip": "Use it to hear how younger Filipinos talk about stress and seeking help.",
+   "opened": false,
+   "how": "official site mentalhealthph.org (fetched) links to this exact YouTube URL"
+  },
+  {
+   "g": "l-learner",
+   "kind": "podcast",
+   "title": "Comprehensible Tagalog Podcast",
+   "url": "https://podcasts.apple.com/us/podcast/id1782782419",
+   "lv": [
+    "A2",
+    "B2"
+   ],
+   "speaks": "tl",
+   "cost": "free+paid",
+   "clin": false,
+   "en": "A tutor talks in Tagalog about culture and daily life for learners. Episodes are free; courses, one-to-one lessons and an app are sold separately.",
+   "tip": "Listen once for the gist, then again with the free transcript on the show's website.",
+   "opened": true,
+   "how": "fetched Apple Podcasts page: Comprehensible Tagalog Podcast"
+  },
+  {
+   "g": "l-learner",
+   "kind": "podcast",
+   "title": "Learn Tagalog Filipino",
+   "url": "https://podcasts.apple.com/us/podcast/id1438764478",
+   "lv": [
+    "A1",
+    "B1"
+   ],
+   "speaks": "tl+en",
+   "cost": "free+paid",
+   "clin": false,
+   "en": "Weekly conversation lessons by Oliver Villaverde. Full lesson access and practice files are on a paid Patreon.",
+   "tip": "Shadow the sample sentences during a commute and reuse two of them the same day.",
+   "opened": true,
+   "how": "fetched Apple Podcasts page: Learn Tagalog Filipino"
+  },
+  {
+   "g": "l-learner",
+   "kind": "podcast",
+   "title": "Tagalog Tea Time: Learn with Kloe",
+   "url": "https://podcasts.apple.com/us/podcast/id1895591259",
+   "lv": [
+    "A1",
+    "A2"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "A relaxed weekly show from Ling on everyday words, phrases, pronunciation and culture.",
+   "tip": "Use it as light review and repeat each new phrase twice before the episode moves on.",
+   "opened": true,
+   "how": "fetched Apple Podcasts page: Tagalog Tea Time: Learn with Kloe"
+  },
+  {
+   "g": "l-learner",
+   "kind": "podcast",
+   "title": "Go Filipino: Let's Learn Tagalog",
+   "url": "https://podcasts.apple.com/ca/podcast/go-filipino-lets-learn-tagalog/id1454231080",
+   "lv": [
+    "A1",
+    "B1"
+   ],
+   "speaks": "tl+en",
+   "cost": "free",
+   "clin": false,
+   "en": "Structured grammar lessons with exercises by Kris Andres. It is an archive: the newest episode listed is from November 2022.",
+   "tip": "Work through the lessons in order when you want verb forms explained properly.",
+   "opened": true,
+   "how": "fetched Apple Podcasts page: Go Filipino: Let's Learn Tagalog"
+  },
+  {
+   "g": "l-native",
+   "kind": "podcast",
+   "title": "SBS Filipino",
+   "native": "SBS sa Wikang Filipino",
+   "url": "https://podcasts.apple.com/podcast/id161304192",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "Daily news and stories from Australia's public broadcaster for Filipino speakers there.",
+   "tip": "Choose a story you already read about in English so the Tagalog is easier to follow.",
+   "opened": true,
+   "how": "fetched Apple Podcasts page: SBS Filipino, publisher SBS"
+  },
+  {
+   "g": "l-native",
+   "kind": "podcast",
+   "title": "Healthy Pinoy (SBS Filipino)",
+   "url": "https://www.sbs.com.au/language/filipino/en/podcast/healthy-pinoy",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": true,
+   "en": "Health and wellbeing talk with medical professionals, framed around life in Australia.",
+   "tip": "Listen for how professionals explain conditions in plain Filipino, and ignore the Australian system details.",
+   "opened": true,
+   "how": "fetched SBS page: Healthy Pinoy description"
+  },
+  {
+   "g": "l-native",
+   "kind": "podcast",
+   "title": "Share Ko Lang",
+   "url": "https://podcasts.apple.com/podcast/id1576148456",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": true,
+   "en": "GMA News podcast where psychologist Dr. Anna Tuazon talks about love, life and work. The newest episode listed is from December 2024.",
+   "tip": "Notice how she reflects feelings back to guests, then try the same phrases in role-play.",
+   "opened": true,
+   "how": "fetched Apple Podcasts page: GMA News, latest Dec 29 2024"
+  },
+  {
+   "g": "l-native",
+   "kind": "podcast",
+   "title": "The Howie Severino Podcast",
+   "url": "https://podcasts.apple.com/us/podcast/the-howie-severino-podcast/id1561087938",
+   "lv": [
+    "Native",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": false,
+   "en": "Long interviews by a veteran GMA journalist on history and current issues. Many episodes are largely in English, so check before choosing.",
+   "tip": "Pick episodes with Filipino titles for more Tagalog.",
+   "opened": true,
+   "how": "fetched Apple Podcasts page: publisher GMA News"
+  },
+  {
+   "g": "l-native",
+   "kind": "podcast",
+   "title": "Teka Teka",
+   "url": "https://podcasts.apple.com/ph/podcast/teka-teka/id1529866617",
+   "lv": [
+    "Native",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": false,
+   "en": "PumaPodcast's explainer show on news topics. The page does not state its language, so the Tagalog share needs a listening check.",
+   "tip": "Listen to the first five minutes twice to catch the question the episode sets out to answer.",
+   "opened": true,
+   "how": "fetched Apple Podcasts page: Teka Teka, PumaPodcast; language share not confirmed"
+  },
+  {
+   "g": "l-native",
+   "kind": "podcast",
+   "title": "Wake Up With Jim and Saab",
+   "url": "https://podcasts.apple.com/podcast/id1403299829",
+   "lv": [
+    "Native",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free+paid",
+   "clin": false,
+   "en": "A casual two-host talk show about everyday life, with heavy code-switching and explicit episodes. An optional membership offers extras.",
+   "tip": "Use it only to get used to fast Taglish banter.",
+   "opened": true,
+   "how": "fetched Apple Podcasts page: publisher Jim and Saab and The Pod Network"
+  },
+  {
+   "g": "l-radio",
+   "kind": "radio",
+   "title": "DZBB Super Radyo",
+   "url": "https://www.gmanetwork.com/radio/dzbb",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "GMA's Manila news and talk station with a live audio stream on its page. No geographic limit is stated.",
+   "tip": "Leave it on during routine tasks and jot down words you hear repeatedly.",
+   "opened": true,
+   "how": "fetched page with 'Listen to DZBB Live Audio Stream' section"
+  },
+  {
+   "g": "l-radio",
+   "kind": "radio",
+   "title": "DZRH",
+   "url": "https://dzrh.com.ph/about-us",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "One of the long-running Manila news radio stations. Its site has a live streaming label and links to its social channels.",
+   "tip": "Catch a newscast at the top of the hour and listen for numbers, places and dates.",
+   "opened": true,
+   "how": "fetched dzrh.com.ph/about-us; player itself not tested, geo limits not stated"
+  },
+  {
+   "g": "l-radio",
+   "kind": "radio",
+   "title": "Radyo Veritas 846",
+   "native": "Ang Radyo ng Simbahan",
+   "url": "https://www.veritasph.net/livestream/",
+   "lv": [
+    "B2",
+    "Native"
+   ],
+   "speaks": "taglish",
+   "cost": "free",
+   "clin": false,
+   "en": "The Catholic station in Manila, streaming its programmes live through YouTube on its website. No geographic limit is stated.",
+   "tip": "Tune in for a reflection or homily, which is usually slower than news talk.",
+   "opened": true,
+   "how": "fetched veritasph.net/livestream: embedded live stream, DZRV 846"
+  },
+  {
+   "g": "l-faith",
+   "kind": "podcast",
+   "title": "Tagalog Mass Readings (Awit at Papuri)",
+   "url": "https://podcasts.apple.com/ph/podcast/tagalog-mass-readings-awitatpapuri-com/id405631870",
+   "lv": [
+    "B1",
+    "B2"
+   ],
+   "speaks": "tl",
+   "cost": "free",
+   "clin": false,
+   "en": "Daily audio of the Catholic Mass readings in Filipino from a lay volunteer apostolate. It is not an official Church office.",
+   "tip": "Read the same passage in English first, then listen for the formal vocabulary.",
+   "opened": true,
+   "how": "fetched Apple Podcasts page and awitatpapuri.com/about"
+  }
+ ],
+ "rejected": [
+  {
+   "title": "Philippine Psychiatric Association YouTube",
+   "why": "No official channel confirmed by search"
+  },
+  {
+   "title": "National Center for Mental Health YouTube",
+   "why": "No official channel found; ncmh.gov.ph shows no social links"
+  },
+  {
+   "title": "Radyo Pilipinas stream",
+   "why": "No live stream found on radyopilipinas.ph; Wikipedia says 738 kHz went off air July 2026"
+  },
+  {
+   "title": "DZMM TeleRadyo",
+   "why": "Renamed back from Teleradyo Serbisyo in 2025; no official stream URL confirmed"
+  },
+  {
+   "title": "Tagalog With Kirby",
+   "why": "Channel page showed only the name; teaching content and activity not confirmed"
+  },
+  {
+   "title": "Teacher Pher",
+   "why": "Channel aimed at teachers and parents, mixed reviews and tutorials, not learner content"
+  },
+  {
+   "title": "Filipino Fairy Tales / Hiraya Manawari / Bayani playlists",
+   "why": "Uploader or rights not confirmed"
+  }
+ ]
+}
