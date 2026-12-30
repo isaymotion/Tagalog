@@ -4,6 +4,18 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '3.25.0', date: '2026-12-30', title: 'Immersion: watch, listen and read real Tagalog',
+    items: [
+      { type: 'feature', text: 'Immersion (Practice → Immersion, also in the menu under Learn): 59 outside sources of real Tagalog to watch, hear and read, sorted by level from A1 to Native. Watch: lessons explained in English, easy Tagalog for learners, news, documentaries, and health and mental health channels. Listen: podcasts for learners and for Filipino listeners, Manila radio and the daily Mass readings. Read: free courses, dictionaries, children\'s books, newspapers in Filipino, patient health pages and Scripture.' },
+      { type: 'feature', text: 'Listening log at the top of the page: add 5, 10, 15 or 30 minutes after you listen and see today, this week and a seven-day chart. Logged time counts toward your streak.' },
+      { type: 'feature', text: 'Look up a word you hear: a box that searches this app\'s dictionary, tries the root word, and offers Tagalog.com when the word is not here.' },
+      { type: 'feature', text: 'Ear guide: the short forms you hear beside the full forms you learned (hindi and di, mayroon and meron, at saka and tsaka), and six word lists to tick off as you hear them in real speech.' },
+      { type: 'feature', text: 'Captions guide: how to get Filipino captions on YouTube, read them in English, slow a video down, and use a translate app near a speaker. It says plainly that the live captions built into phones and computers do not handle Filipino yet.' },
+      { type: 'update', text: 'Star the sources you use and they collect under Mine; stars and the log are part of your backup. Three YouTube playlists can play inside the app; nothing loads from YouTube until you tap Play here. How to Use has a new topic for Immersion.' },
+      { type: 'update', text: 'Immersion needs internet and opens other sites, which this app does not control. Links were checked on 30 December 2026; tell us if one stops working. Do not run a patient\'s speech through caption or translate tools. The Ear guide is a draft, like all new Tagalog in the app.' }
+    ]
+  },
+  {
     version: '3.24.0',
     date: '2026-12-24',
     title: 'How to Use, with a guided tour',
