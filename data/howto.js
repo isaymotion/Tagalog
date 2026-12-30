@@ -49,6 +49,21 @@ window.HOWTO = {
       ]
     },
     {
+      id: 'immersion', title: 'Practise with real Tagalog', summary: 'Videos, audio and reading by level',
+      body: [
+        { steps: ['Tap **Practice**, then **Immersion**. It is also in the menu, under Learn.', 'Choose **Watch**, **Listen** or **Read**, then your level.', 'Tap the **star** on a source you like. It collects under **Mine**.', 'After you listen, add your minutes to the **Listening log**. They count toward your streak.'] },
+        'Heard a word you do not know? Type it in **Look up a word you hear**.',
+        { note: 'The links open other sites and need internet. A video loads from YouTube only when you tap **Play here** or open the link.' }
+      ],
+      tour: [
+        { at: '#/practice', target: 'main a[href="#/immersion"]', title: 'Open Immersion', text: 'You will find it on the Practice page, and in the menu under Learn.' },
+        { at: '#/immersion', target: ['main .imm-filters .seg', 'main .imm-tabs'], title: 'Pick your level', text: 'The list then shows only what suits that level.' },
+        { at: '#/immersion', target: 'main [data-star]', title: 'Star a source', text: 'Starred sources collect under Mine, so they are easy to find again.' },
+        { at: '#/immersion', target: 'main .imm-logbtns', title: 'Log your minutes', text: 'Tap how long you listened. If you tap the wrong one, use Undo.' },
+        { at: '#/immersion', target: ['#immq', 'main .imm-look'], title: 'Look up a word', text: 'Type a word the way it sounds to find it in the dictionary.' }
+      ]
+    },
+    {
       id: 'cards', title: 'Remember it with flashcards', summary: 'Cards come back when you need them',
       body: [
         'Tap **Cards** and choose a deck. Cards you know come back less often, and cards you miss come back sooner.',
