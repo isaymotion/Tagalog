@@ -1,6 +1,6 @@
 # Usap Tayo — handoff
 
-## 3.25.1 (2027-01-01): on branch `wip-3.25.1` (e29cb1a), awaiting her word to publish
+## 3.25.1 (2027-01-01): LIVE, main e29cb1a
 - Her report: on iPhone, a handout PDF could not be saved and there was no way back to the app. Fix: `App.savePdf(blob, name, status)` in `js/core.js` (panel + share sheet on iPhone/iPad, ordinary download elsewhere). Used by handout.js, grammar-handout.js and mse-sheet.js. Any new PDF must go through it.
 - Test: `python3 tests/pdf_ios.py http://localhost:8765/index.html <outdir>` prints `PDF IOS OK` (share sheet is stubbed; the real one must be checked on her phone).
 
