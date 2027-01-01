@@ -4,6 +4,14 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '3.25.2', date: '2027-01-01', title: 'MSE interviewer sheet: footer no longer covers text',
+    items: [
+      { type: 'correction', text: 'MSE interviewer sheet, page 1: the last lines on mania were cut off and printed under the footer. The whole note now shows, and the footer sits below the text on every page. The Download PDF file is remade; if you saved or printed the old one, please replace it.' },
+      { type: 'correction', text: 'Delusions section: the small labels (Per, Jeal, Proof and others) no longer cover the start of the question, in the app or on paper.' },
+      { type: 'update', text: 'The sheet now prints on four pages on Letter paper as well as A4. With Show English on it needs more pages, and long columns run on to the next page.' }
+    ]
+  },
+  {
     version: '3.25.1', date: '2027-01-01', title: 'Saving a PDF on iPhone and iPad',
     items: [
       { type: 'correction', text: 'On iPhone and iPad, Download PDF no longer opens the PDF over the app with no way back. When the PDF is ready, a panel offers Save or share (choose Save to Files to keep it, or print or send it from there) and Back to the app. This covers every handout page and the MSE interviewer sheet. Other devices download the file as before.' }

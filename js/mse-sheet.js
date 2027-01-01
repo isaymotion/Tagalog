@@ -68,7 +68,7 @@
     if (sec.obs) {
       return '<section class="ms-sec" id="ms-' + sec.id + '">' + head + '<div class="ms-obs">' + sec.obs.map(([k, v]) => '<span><b>' + esc(k) + ':</b> ' + esc(v) + '</span>').join('') + '</div></section>';
     }
-    const body = sec.blocks.map((bl) => (bl.h ? '<h3>' + esc(bl.h) + '</h3>' : '') + '<ul>' + bl.items.map(item).filter(Boolean).map((it) =>
+    const body = sec.blocks.map((bl) => (bl.h ? '<h3>' + esc(bl.h) + '</h3>' : '') + '<ul' + (bl.items.some((x) => x && x.b && String(x.b).length > 2) ? ' class="ms-wide"' : '') + '>' + bl.items.map(item).filter(Boolean).map((it) =>
       '<li class="' + (it.b ? 'k' : '') + '">' + (it.b ? '<span class="ms-b">' + esc(it.b) + '</span>' : '') + '<span class="ms-tl">' + esc(it.tl) + '</span>' +
       (it.arrow ? ' <span class="ms-arrow">' + esc(it.arrow) + '</span>' : '') + (it.ut && !sec.ut ? ' ' + UT : '') +
       ' ' + App.sayBtn(it.tl) + (it.sub ? '<div class="ms-sub-opts">' + esc(it.sub) + '</div>' : '') + (showEn && it.en ? '<div class="ms-gloss">' + esc(it.en) + '</div>' : '') + '</li>').join('') + '</ul>').join('');
@@ -83,7 +83,7 @@
     const allPages = window.PSYCH_SUD ? d.pages.concat([[['sud-open', 'sud-crit'], ['sud-betel', 'sud-alcohol'], ['sud-tobacco', 'sud-gambling']], [['sud-mi'], ['sud-psy1'], ['sud-psy2', 'sud-nurse']]]) : d.pages;
     const subs = [d.subtitle, d.reminder, 'Substance use screening: DSM-5-TR criteria, AUDIT-C, Fagerström, sugal · Resident at Nurse', 'Brief intervention: motivational interviewing, psychoeducation, nurse script · Resident at Nurse'];
     const pages = allPages.map((cols, pi) =>
-      '<div class="ms-page">' +
+      '<div class="ms-page ms-page--' + (pi + 1) + '">' +
       '<div class="ms-head"><div><div class="ms-title">' + esc(d.title) + '</div><div class="ms-sub">' + esc(subs[pi] || '') + '</div></div>' +
       '<div class="ms-right"><b>' + esc(inst.name || '') + '</b><br>Psychiatry and Public Mental Health Residency Training Program</div></div>' +
       '<div class="ms-cols">' + cols.map((c) => '<div class="ms-col">' + c.map((id) => renderSection(byId[id], showEn)).join('') + '</div>').join('') + '</div>' +
