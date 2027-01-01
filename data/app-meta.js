@@ -3,15 +3,15 @@ window.APP_META = {
   name: 'Usap Tayo',
   short: 'Usap Tayo',
   tagline: 'Tagalog for the psychiatric interview',
-  version: '3.25.0',
+  version: '3.25.1',
   kofi: 'https://ko-fi.com/isaymotion',   // support link shown in the footer
   repo: 'Tagalog',
-  updated: 'December 2026',
+  updated: 'January 2027',
   author: 'Isabella Navarro, MD',
   email: 'isaymotion@gmail.com',
   // Institution whose nursing de-escalation checklist and discharge form the app follows (shown on handouts).
   institution: { name: 'Mariveles Mental Wellness and General Hospital', address: 'P. Monroe Street Poblacion, Mariveles, Bataan, Philippines 2105', short: 'MMWGH', deescForm: 'MMH-NUR-04-112-01', dischargeForm: 'MMH-MED-04-04-02' },
-  attribution: 'App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com'
+  attribution: 'App created by Isabella Navarro, MD. Latest version January 2027. isaymotion@gmail.com'
 };
 
 /* Show the "Other apps" group in the menu? Off for now: the apps are not interlinked yet.

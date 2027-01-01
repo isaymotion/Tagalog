@@ -1058,7 +1058,7 @@
           const logo = await App.pdfKit.logo();
           const m = build(o);
           const name = (m.title || pg.file).replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').toLowerCase() + (o.english === 'hide' && topic !== 'lesson' ? '-tagalog-only' : '') + '.pdf';
-          pdfMake.createPdf(docDef(m, logo)).download(name, () => { stat.textContent = 'Downloaded ' + name; btn.disabled = false; });
+          pdfMake.createPdf(docDef(m, logo)).getBlob((blob) => { btn.disabled = false; App.savePdf(blob, name, (m) => { stat.textContent = m; }); });
           App.activity(5);
         } catch (e) {
           stat.textContent = ''; btn.disabled = false;

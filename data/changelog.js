@@ -4,6 +4,12 @@
    For every release: add an entry here, then bump APP_META.version (data/app-meta.js) and VERSION in sw.js. */
 window.APP_CHANGELOG = [
   {
+    version: '3.25.1', date: '2027-01-01', title: 'Saving a PDF on iPhone and iPad',
+    items: [
+      { type: 'correction', text: 'On iPhone and iPad, Download PDF no longer opens the PDF over the app with no way back. When the PDF is ready, a panel offers Save or share (choose Save to Files to keep it, or print or send it from there) and Back to the app. This covers every handout page and the MSE interviewer sheet. Other devices download the file as before.' }
+    ]
+  },
+  {
     version: '3.25.0', date: '2026-12-30', title: 'Immersion: watch, listen and read real Tagalog',
     items: [
       { type: 'feature', text: 'Immersion (Practice → Immersion, also in the menu under Learn): 59 outside sources of real Tagalog to watch, hear and read, sorted by level from A1 to Native. Watch: lessons explained in English, easy Tagalog for learners, news, documentaries, and health and mental health channels. Listen: podcasts for learners and for Filipino listeners, Manila radio and the daily Mass readings. Read: free courses, dictionaries, children\'s books, newspapers in Filipino, patient health pages and Scripture.' },

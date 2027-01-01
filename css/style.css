@@ -1313,3 +1313,13 @@ button.nav-item { width: 100%; border: 0; background: none; font: inherit; color
 .imm-roothd { margin: 10px 0 0; }
 #immbody > h2 { margin-top: 20px; }
 #immbody > .notice { margin-bottom: 12px; }
+
+/* 3.25.1: "Your PDF is ready" panel on iPhone and iPad (App.savePdf, js/core.js) */
+.pdfsave { width: min(420px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); overflow: auto; margin: auto; padding: 20px; border: 1px solid var(--rule); border-radius: 20px; background: var(--surface); color: var(--ink); }
+.pdfsave::backdrop { background: rgba(0, 0, 0, .45); }
+.pdfsave h2 { margin: 0 0 6px; }
+.pdfsave p { margin: 0 0 12px; }
+.pdfsave__n { font-weight: 700; overflow-wrap: anywhere; }
+.pdfsave__e:empty { display: none; }
+.pdfsave__b { display: flex; flex-direction: column; gap: 10px; }
+.pdfsave__b .btn { justify-content: center; min-height: 48px; }

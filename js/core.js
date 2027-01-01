@@ -493,6 +493,54 @@
     st.textContent = '@media print { @page { size: ' + (size === 'LETTER' ? 'letter' : size || 'A4') + '; margin: ' + (margin || '14mm') + '; } }';
     window.print();
   };
+
+  /* ---------- Saving a PDF (3.25.1) ---------- */
+  // On an iPhone or iPad a downloaded PDF opens over the app, and an app opened from the Home Screen has no Back button
+  // there, so the reader is stuck. On those devices the finished PDF is offered in a panel whose button opens the share
+  // sheet (Save to Files, Print, AirDrop, Messages). The share sheet needs a fresh tap, which is why it does not open by
+  // itself after the PDF is made. Every other device downloads the file as before.
+  App.isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  App.isStandalone = () => !!((window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone);
+  const downloadBlob = (blob, name) => {
+    const url = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = url; a.download = name; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 40000);
+  };
+  // App.savePdf(blob, name, status): status(text) is called with each message for the page that made the PDF.
+  App.savePdf = (blob, name, status) => {
+    const say = status || (() => {});
+    if (!App.isIOS()) { downloadBlob(blob, name); say('Downloaded ' + name); return; }
+    let file = null; try { file = new File([blob], name, { type: 'application/pdf' }); } catch (e) {}
+    const canShare = !!(file && navigator.share && navigator.canShare && navigator.canShare({ files: [file] }));
+    const canLink = !canShare && !App.isStandalone();   // a Safari tab can download; the Home Screen app cannot
+    document.querySelectorAll('.pdfsave').forEach((x) => x.remove());
+    const d = document.createElement('dialog');
+    d.className = 'pdfsave'; d.setAttribute('aria-labelledby', 'pdfsaveT');
+    d.innerHTML = '<h2 id="pdfsaveT">Your PDF is ready</h2><p class="pdfsave__n">' + App.esc(name) + '</p>' +
+      '<p>' + (canShare ? 'Tap Save or share, then choose <b>Save to Files</b> to keep it on this device. You can also print it or send it from there.'
+        : canLink ? 'Tap Download. Safari keeps the file in Downloads, in the Files app.'
+          : 'This version of iOS cannot save a PDF from the Home Screen app. Open Usap Tayo in Safari and make the PDF there, or update iOS.') + '</p>' +
+      '<p class="small pdfsave__e" role="status"></p>' +
+      '<div class="pdfsave__b">' + (canShare || canLink ? '<button type="button" class="btn primary" data-save>' + (canShare ? 'Save or share' : 'Download') + '</button>' : '') +
+      '<button type="button" class="btn" data-close>Back to the app</button></div>';
+    document.body.appendChild(d);
+    const close = () => { window.removeEventListener('hashchange', close); if (d.open && d.close) d.close(); d.remove(); };
+    window.addEventListener('hashchange', close);
+    d.addEventListener('cancel', (e) => { e.preventDefault(); close(); });
+    d.onclick = (e) => { if (e.target === d) close(); };
+    d.querySelector('[data-close]').onclick = close;
+    const go = d.querySelector('[data-save]');
+    if (go) go.onclick = () => {
+      if (!canShare) { downloadBlob(blob, name); say('Downloaded ' + name); close(); return; }
+      navigator.share({ files: [file] }).then(() => { say('Done: ' + name); close(); }).catch((err) => {
+        // Closing the share sheet without choosing is not an error: the panel stays so it can be opened again.
+        if (!err || err.name !== 'AbortError') d.querySelector('.pdfsave__e').textContent = 'The share sheet did not open. Tap Save or share again.';
+      });
+    };
+    say('PDF ready');
+    if (d.showModal) d.showModal(); else d.setAttribute('open', '');
+  };
   let toastTimer;
   App.toast = (msg) => {
     let t = document.querySelector('.toast');

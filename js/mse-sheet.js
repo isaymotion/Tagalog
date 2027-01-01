@@ -94,11 +94,23 @@
       '<p class="muted">Every screening question for the Tagalog MSE on four pages: mood, depression, suicide, mania, hallucinations, delusions, violence, cognition, insight and judgment, then substance use (DSM-5-TR criteria, AUDIT-C, Fagerström, gambling) and the brief intervention with psychoeducation and the nurse script. Phrases marked <span class="ms-ut">UT</span> are the same ones you drill elsewhere in the app; the rest are ward questions written for this sheet. Tap a line to hear it.</p>' +
       '<div class="ho-controls row" style="margin-bottom:14px">' +
       '<button class="btn sm primary" id="msPrint">Print</button>' +
-      '<a class="btn sm" href="handouts/Tagalog_MSE_Interviewer_Guide.pdf" download>Download PDF</a>' +
+      '<a class="btn sm" href="handouts/Tagalog_MSE_Interviewer_Guide.pdf" id="msPdf" download>Download PDF</a><span class="muted small" id="msStat" role="status"></span>' +
       '<label class="ho-chk"><input type="checkbox" id="msEn"' + (showEn ? ' checked' : '') + '> Show English</label>' +
       '<a class="btn sm ghost" href="#/psych/handout">Other handouts</a></div>' +
       '<style>@media print { @page { margin: 9mm; } }</style><div class="ms-sheet' + (showEn ? ' ms-en-on' : '') + '">' + pages + '</div>';
     el.querySelector('#msPrint').onclick = () => window.print();
+    // iPhone and iPad: a plain link opens the PDF over the app with no way back, so hand the file to App.savePdf instead.
+    el.querySelector('#msPdf').onclick = async (e) => {
+      if (!App.isIOS()) return;
+      e.preventDefault();
+      const href = e.currentTarget.href, stat = el.querySelector('#msStat');
+      stat.textContent = 'Getting the PDF…';
+      try {
+        const res = await fetch(href);
+        if (!res.ok || !/pdf/.test(res.headers.get('content-type') || '')) throw new Error('not a PDF');   // offline, the service worker may answer with the app page
+        App.savePdf(await res.blob(), 'Tagalog_MSE_Interviewer_Guide.pdf', (m) => { stat.textContent = m; });
+      } catch (err) { stat.textContent = ''; App.toast('The PDF could not load. Check your connection and try again.'); }
+    };
     el.querySelector('#msEn').onchange = (e) => { S().settings.mseSheetEn = e.target.checked; App.save(); V.mseSheet(el); };
   };
 })();

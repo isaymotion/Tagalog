@@ -387,7 +387,7 @@
           await loadPdfMake();
           const logo = await logoDataURL();
           const name = (o.title || 'handout').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').toLowerCase() + (o.english === 'hide' ? '-tagalog-only' : '') + '.pdf';
-          pdfMake.createPdf(docDef(build(o), logo)).download(name, () => { stat.textContent = 'Downloaded ' + name; btn.disabled = false; });
+          pdfMake.createPdf(docDef(build(o), logo)).getBlob((blob) => { btn.disabled = false; App.savePdf(blob, name, (m) => { stat.textContent = m; }); });
           App.activity(5);
         } catch (e) {
           stat.textContent = ''; btn.disabled = false;

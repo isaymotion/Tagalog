@@ -2,7 +2,7 @@
    All isaymotion apps share one origin (isaymotion.github.io), so this worker only ever deletes caches that
    start with its own PREFIX. 'usaptayo-audio' holds the recorded clips and is kept across versions. */
 const PREFIX = 'usaptayo-';
-const VERSION = PREFIX + '3.25.0';
+const VERSION = PREFIX + '3.25.1';
 const KEEP = ['usaptayo-audio'];
 const FILES = ['./data/howto.js', './js/tour.js', './js/offline.js', './offline-files.json', 
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
